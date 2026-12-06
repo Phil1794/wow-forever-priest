@@ -6,7 +6,7 @@ Data source: wago.tools DB2 CSV exports for the current live build.
 No third-party calculator code is used.
 
 Usage:
-  python tools/sync_data.py --proxy http://127.0.0.1:7897
+  python tools/sync_data.py --proxy http://127.0.0.1:7890
   python tools/sync_data.py --build 1.60.1.71309 --refresh
   python tools/sync_data.py --no-icons          # data only, keep existing icons
 
@@ -534,7 +534,7 @@ def download_icon(http: Http, name: str, icon_dir: str) -> bool:
 def main() -> int:
     parser = argparse.ArgumentParser(description="Build WoW Forever priest talent data from wago.tools")
     parser.add_argument("--build", help="Client build, e.g. 1.60.1.71309 (default: latest live wowf build)")
-    parser.add_argument("--proxy", help="HTTP proxy, e.g. http://127.0.0.1:7897")
+    parser.add_argument("--proxy", help="HTTP proxy, e.g. http://127.0.0.1:7890")
     parser.add_argument("--cache-dir", default=os.path.join(os.path.dirname(os.path.abspath(__file__)), "cache"),
                         help="CSV cache directory (default: tools/cache)")
     parser.add_argument("--refresh", action="store_true", help="Ignore CSV cache")
