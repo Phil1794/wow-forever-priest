@@ -41,9 +41,9 @@ python -m http.server 8099
 数据由 `tools/sync_data.py` 从 wago.tools 的客户端 DB2 导出生成。需要联网，国内可能需要代理：
 
 ```bash
-python tools/sync_data.py --proxy http://127.0.0.1:7897
+python tools/sync_data.py --proxy http://127.0.0.1:7890
 # 或指定 build：
-python tools/sync_data.py --build 1.60.1.71309 --proxy http://127.0.0.1:7897
+python tools/sync_data.py --build 1.60.1.71309 --proxy http://127.0.0.1:7890
 ```
 
 脚本会：

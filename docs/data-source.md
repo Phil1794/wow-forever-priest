@@ -113,7 +113,7 @@ fetch('https://wago.tools/api/builds')
 游戏公告天赋变更后：
 
 ```bash
-python tools/sync_data.py --proxy http://127.0.0.1:7897 --refresh
+python tools/sync_data.py --proxy http://127.0.0.1:7890 --refresh
 ```
 
 1. 检查输出末尾是否 `All descriptions resolved.`。
