@@ -1,0 +1,21 @@
+{
+ "build": "1.60.1.71309",
+ "generatedAt": "2026-12-05T17:31:10Z",
+ "dataSha256": "2aa5fc385fc9cb5193eb7ceb6c0d7a81fab562404ad8d3292a67c07649274899",
+ "dataBytes": 135427,
+ "locale": "zhCN",
+ "talentCount": 52,
+ "treeCounts": {
+  "discipline": 18,
+  "holy": 17,
+  "shadow": 17
+ },
+ "skillCount": 44,
+ "skillCounts": {
+  "discipline": 13,
+  "holy": 15,
+  "shadow": 16
+ },
+ "source": "wago.tools",
+ "traitTreeId": 1114
+}

@@ -1,0 +1,5959 @@
+{
+ "schema": 1,
+ "game": "wow-forever",
+ "clientProduct": "wowf",
+ "build": "1.60.1.71309",
+ "locale": "zhCN",
+ "generatedAt": "2026-12-05T17:31:10Z",
+ "source": {
+  "name": "wago.tools",
+  "url": "https://wago.tools",
+  "tables": [
+   "TraitNode",
+   "TraitNodeGroup",
+   "TraitNodeGroupXTraitNode",
+   "TraitNodeGroupDisplayInfo",
+   "TraitNodeXTraitNodeEntry",
+   "TraitNodeEntry",
+   "TraitDefinition",
+   "TraitDefinitionEffectPoints",
+   "TraitEdge",
+   "Curve",
+   "CurvePoint",
+   "Spell",
+   "SpellName",
+   "SpellMisc",
+   "SpellEffect",
+   "SpellDuration",
+   "SpellRadius",
+   "SpellAuraOptions",
+   "SkillLine",
+   "SkillLineAbility",
+   "SpellLevels",
+   "SpellCastTimes"
+  ],
+  "traitTreeId": 1114
+ },
+ "class": {
+  "id": 5,
+  "name": "牧师",
+  "color": "#FFFFFF"
+ },
+ "rules": {
+  "maxPoints": 51,
+  "minLevel": 10,
+  "maxLevel": 60,
+  "pointsPerLevel": 1,
+  "tierStep": 5,
+  "prerequisiteRule": "requires the prerequisite talent at max rank"
+ },
+ "trees": [
+  {
+   "id": 613,
+   "key": "discipline",
+   "name": "戒律",
+   "order": 0,
+   "index": 0,
+   "icon": "spell_holy_wordfortitude"
+  },
+  {
+   "id": 56,
+   "key": "holy",
+   "name": "神圣",
+   "order": 1,
+   "index": 1,
+   "icon": "spell_holy_holybolt"
+  },
+  {
+   "id": 78,
+   "key": "shadow",
+   "name": "暗影",
+   "order": 2,
+   "index": 2,
+   "icon": "spell_shadow_shadowwordpain"
+  }
+ ],
+ "talents": [
+  {
+   "id": 110853,
+   "tree": 0,
+   "treeId": 613,
+   "row": 0,
+   "col": 0,
+   "tierReq": 0,
+   "maxRank": 5,
+   "name": "圣光之力",
+   "icon": "spell_holy_searinglight",
+   "spellId": 1309969,
+   "requires": [],
+   "descriptions": [
+    "你的惩击和苦修法术对受到你的神圣之火或暗言术：痛影响的目标造成的伤害提高2%。",
+    "你的惩击和苦修法术对受到你的神圣之火或暗言术：痛影响的目标造成的伤害提高4%。",
+    "你的惩击和苦修法术对受到你的神圣之火或暗言术：痛影响的目标造成的伤害提高6%。",
+    "你的惩击和苦修法术对受到你的神圣之火或暗言术：痛影响的目标造成的伤害提高8%。",
+    "你的惩击和苦修法术对受到你的神圣之火或暗言术：痛影响的目标造成的伤害提高10%。"
+   ]
+  },
+  {
+   "id": 105850,
+   "tree": 0,
+   "treeId": 613,
+   "row": 0,
+   "col": 1,
+   "tierReq": 0,
+   "maxRank": 2,
+   "name": "魔杖专精",
+   "icon": "inv_wand_01",
+   "spellId": 14524,
+   "requires": [],
+   "descriptions": [
+    "使你的魔杖造成的伤害提高13%。",
+    "使你的魔杖造成的伤害提高25%。"
+   ]
+  },
+  {
+   "id": 105849,
+   "tree": 0,
+   "treeId": 613,
+   "row": 0,
+   "col": 2,
+   "tierReq": 0,
+   "maxRank": 5,
+   "name": "双生戒律",
+   "icon": "spell_holy_sealofvengeance",
+   "spellId": 1225132,
+   "requires": [],
+   "descriptions": [
+    "使你的瞬发法术的伤害和治疗效果提高1%。",
+    "使你的瞬发法术的伤害和治疗效果提高2%。",
+    "使你的瞬发法术的伤害和治疗效果提高3%。",
+    "使你的瞬发法术的伤害和治疗效果提高4%。",
+    "使你的瞬发法术的伤害和治疗效果提高5%。"
+   ]
+  },
+  {
+   "id": 105848,
+   "tree": 0,
+   "treeId": 613,
+   "row": 1,
+   "col": 0,
+   "tierReq": 5,
+   "maxRank": 3,
+   "name": "无声消退",
+   "icon": "spell_nature_manaregentotem",
+   "spellId": 14523,
+   "requires": [],
+   "descriptions": [
+    "使你的法术产生的威胁值降低10%，并使你受到的昏迷、恐惧和沉默效果的持续时间缩短5%。",
+    "使你的法术产生的威胁值降低20%，并使你受到的昏迷、恐惧和沉默效果的持续时间缩短10%。",
+    "使你的法术产生的威胁值降低30%，并使你受到的昏迷、恐惧和沉默效果的持续时间缩短15%。"
+   ]
+  },
+  {
+   "id": 110852,
+   "tree": 0,
+   "treeId": 613,
+   "row": 1,
+   "col": 1,
+   "tierReq": 5,
+   "maxRank": 3,
+   "name": "神圣精准",
+   "icon": "spell_holy_divineillumination",
+   "spellId": 1309957,
+   "requires": [],
+   "descriptions": [
+    "使你的神圣法术命中几率提高6%。",
+    "使你的神圣法术命中几率提高12%。",
+    "使你的神圣法术命中几率提高18%。"
+   ]
+  },
+  {
+   "id": 105837,
+   "tree": 0,
+   "treeId": 613,
+   "row": 1,
+   "col": 2,
+   "tierReq": 5,
+   "maxRank": 5,
+   "name": "心灵之力",
+   "icon": "spell_nature_enchantarmor",
+   "spellId": 18551,
+   "requires": [],
+   "descriptions": [
+    "使你的智力总值提高2%。",
+    "使你的智力总值提高4%。",
+    "使你的智力总值提高6%。",
+    "使你的智力总值提高8%。",
+    "使你的智力总值提高10%。"
+   ]
+  },
+  {
+   "id": 105845,
+   "tree": 0,
+   "treeId": 613,
+   "row": 1,
+   "col": 3,
+   "tierReq": 5,
+   "maxRank": 2,
+   "name": "殉难",
+   "icon": "spell_nature_tranquility",
+   "spellId": 14531,
+   "requires": [],
+   "descriptions": [
+    "使你有50%的几率在受到敌人的近战或远程爆击后得到专注施法，持续6秒。专注施法效果可以让你在施法时不会因为受到伤害而延长施法时间，且令你抵抗打断效果的几率提高20%。",
+    "使你有100%的几率在受到敌人的近战或远程爆击后得到专注施法，持续6秒。专注施法效果可以让你在施法时不会因为受到伤害而延长施法时间，且令你抵抗打断效果的几率提高20%。"
+   ]
+  },
+  {
+   "id": 105842,
+   "tree": 0,
+   "treeId": 613,
+   "row": 2,
+   "col": 0,
+   "tierReq": 10,
+   "maxRank": 3,
+   "name": "精神敏锐",
+   "icon": "ability_hibernation",
+   "spellId": 14520,
+   "requires": [],
+   "descriptions": [
+    "使你的惩击、神圣之火和瞬发法术消耗的法力值降低3%。",
+    "使你的惩击、神圣之火和瞬发法术消耗的法力值降低7%。",
+    "使你的惩击、神圣之火和瞬发法术消耗的法力值降低10%。"
+   ]
+  },
+  {
+   "id": 105844,
+   "tree": 0,
+   "treeId": 613,
+   "row": 2,
+   "col": 1,
+   "tierReq": 10,
+   "maxRank": 1,
+   "name": "心灵专注",
+   "icon": "spell_frost_windwalkon",
+   "spellId": 14751,
+   "requires": [],
+   "descriptions": [
+    "激活之后，你的下一个法术所消耗的法力值减少100%，造成爆击或极效治疗的几率提高25%（如果它是非周期性法术且有可能造成这些效果的话）。"
+   ]
+  },
+  {
+   "id": 105846,
+   "tree": 0,
+   "treeId": 613,
+   "row": 2,
+   "col": 2,
+   "tierReq": 10,
+   "maxRank": 3,
+   "name": "强化真言术：盾",
+   "icon": "spell_holy_powerwordshield",
+   "spellId": 14748,
+   "requires": [],
+   "descriptions": [
+    "使你的真言术：盾所吸收的伤害量提高7%。",
+    "使你的真言术：盾所吸收的伤害量提高14%。",
+    "使你的真言术：盾所吸收的伤害量提高20%。"
+   ]
+  },
+  {
+   "id": 105843,
+   "tree": 0,
+   "treeId": 613,
+   "row": 2,
+   "col": 3,
+   "tierReq": 10,
+   "maxRank": 3,
+   "name": "冥想",
+   "icon": "spell_nature_sleep",
+   "spellId": 14521,
+   "requires": [],
+   "descriptions": [
+    "使你在施法时仍保持17%的法力回复速度。",
+    "使你在施法时仍保持33%的法力回复速度。",
+    "使你在施法时仍保持50%的法力回复速度。"
+   ]
+  },
+  {
+   "id": 105841,
+   "tree": 0,
+   "treeId": 613,
+   "row": 3,
+   "col": 0,
+   "tierReq": 15,
+   "maxRank": 3,
+   "name": "强化心灵之火",
+   "icon": "spell_holy_innerfire",
+   "spellId": 14747,
+   "requires": [],
+   "descriptions": [
+    "使你的心灵之火的护甲值加成提高15%，并使其总充能次数提高4次。",
+    "使你的心灵之火的护甲值加成提高30%，并使其总充能次数提高8次。",
+    "使你的心灵之火的护甲值加成提高45%，并使其总充能次数提高12次。"
+   ]
+  },
+  {
+   "id": 105838,
+   "tree": 0,
+   "treeId": 613,
+   "row": 3,
+   "col": 1,
+   "tierReq": 15,
+   "maxRank": 2,
+   "name": "强化法力燃烧",
+   "icon": "spell_shadow_manaburn",
+   "spellId": 14750,
+   "requires": [],
+   "descriptions": [
+    "使你的法力燃烧的施法时间缩短0.5秒。",
+    "使你的法力燃烧的施法时间缩短1.0秒。"
+   ]
+  },
+  {
+   "id": 105839,
+   "tree": 0,
+   "treeId": 613,
+   "row": 3,
+   "col": 2,
+   "tierReq": 15,
+   "maxRank": 1,
+   "name": "灵魂守护",
+   "icon": "spell_holy_pureofheart",
+   "spellId": 402000,
+   "requires": [
+    {
+     "id": 105846,
+     "rank": 3
+    }
+   ],
+   "descriptions": [
+    "使你的真言术：盾冷却时间缩短4秒，法力消耗降低15%。"
+   ]
+  },
+  {
+   "id": 105834,
+   "tree": 0,
+   "treeId": 613,
+   "row": 4,
+   "col": 1,
+   "tierReq": 20,
+   "maxRank": 1,
+   "name": "苦修",
+   "icon": "spell_holy_penance",
+   "spellId": 402174,
+   "requires": [],
+   "descriptions": [
+    "向目标释放圣光能量，立即对一名敌人造成42点神圣伤害，或为一名盟友恢复126点生命值，并在接下来的2秒内每1秒重复一次效果。"
+   ]
+  },
+  {
+   "id": 105835,
+   "tree": 0,
+   "treeId": 613,
+   "row": 4,
+   "col": 2,
+   "tierReq": 20,
+   "maxRank": 5,
+   "name": "新生希望",
+   "icon": "spell_holy_holyprotection",
+   "spellId": 425280,
+   "requires": [
+    {
+     "id": 105839,
+     "rank": 1
+    }
+   ],
+   "descriptions": [
+    "你对具有虚弱灵魂的目标施放的快速治疗、次级治疗术、治疗术、强效治疗术和苦修的爆击几率提高2%，并使目标身上虚弱灵魂的剩余持续时间缩短1秒。",
+    "你对具有虚弱灵魂的目标施放的快速治疗、次级治疗术、治疗术、强效治疗术和苦修的爆击几率提高4%，并使目标身上虚弱灵魂的剩余持续时间缩短2秒。",
+    "你对具有虚弱灵魂的目标施放的快速治疗、次级治疗术、治疗术、强效治疗术和苦修的爆击几率提高6%，并使目标身上虚弱灵魂的剩余持续时间缩短3秒。",
+    "你对具有虚弱灵魂的目标施放的快速治疗、次级治疗术、治疗术、强效治疗术和苦修的爆击几率提高8%，并使目标身上虚弱灵魂的剩余持续时间缩短4秒。",
+    "你对具有虚弱灵魂的目标施放的快速治疗、次级治疗术、治疗术、强效治疗术和苦修的爆击几率提高10%，并使目标身上虚弱灵魂的剩余持续时间缩短5秒。"
+   ]
+  },
+  {
+   "id": 105840,
+   "tree": 0,
+   "treeId": 613,
+   "row": 5,
+   "col": 2,
+   "tierReq": 25,
+   "maxRank": 3,
+   "name": "神圣庇护",
+   "icon": "spell_holy_devineaegis",
+   "spellId": 431622,
+   "requires": [],
+   "descriptions": [
+    "你的非周期性极效治疗会在目标身上生成一道保护性护盾，吸收相当于治疗量5%的伤害。最多可吸收1200点伤害，持续12秒。",
+    "你的非周期性极效治疗会在目标身上生成一道保护性护盾，吸收相当于治疗量10%的伤害。最多可吸收1200点伤害，持续12秒。",
+    "你的非周期性极效治疗会在目标身上生成一道保护性护盾，吸收相当于治疗量15%的伤害。最多可吸收1200点伤害，持续12秒。"
+   ]
+  },
+  {
+   "id": 105836,
+   "tree": 0,
+   "treeId": 613,
+   "row": 6,
+   "col": 1,
+   "tierReq": 30,
+   "maxRank": 1,
+   "name": "能量灌注",
+   "icon": "spell_holy_powerinfusion",
+   "spellId": 10060,
+   "requires": [
+    {
+     "id": 105834,
+     "rank": 1
+    }
+   ],
+   "descriptions": [
+    "为目标注入能量，使其法术伤害和治疗量提高20%，持续15秒。"
+   ]
+  },
+  {
+   "id": 105867,
+   "tree": 1,
+   "treeId": 56,
+   "row": 0,
+   "col": 0,
+   "tierReq": 0,
+   "maxRank": 3,
+   "name": "暮光专注",
+   "icon": "spell_holy_healingfocus",
+   "spellId": 14913,
+   "requires": [],
+   "descriptions": [
+    "使你的法术有23%的几率在受到伤害时不损失施法时间。",
+    "使你的法术有47%的几率在受到伤害时不损失施法时间。",
+    "使你的法术有70%的几率在受到伤害时不损失施法时间。"
+   ]
+  },
+  {
+   "id": 105866,
+   "tree": 1,
+   "treeId": 56,
+   "row": 0,
+   "col": 1,
+   "tierReq": 0,
+   "maxRank": 3,
+   "name": "强化恢复",
+   "icon": "spell_holy_renew",
+   "spellId": 14908,
+   "requires": [],
+   "descriptions": [
+    "使你的恢复法术的治疗效果提高5%。",
+    "使你的恢复法术的治疗效果提高10%。",
+    "使你的恢复法术的治疗效果提高15%。"
+   ]
+  },
+  {
+   "id": 110855,
+   "tree": 1,
+   "treeId": 56,
+   "row": 0,
+   "col": 2,
+   "tierReq": 0,
+   "maxRank": 5,
+   "name": "神圣专精",
+   "icon": "spell_holy_sealofsalvation",
+   "spellId": 14889,
+   "requires": [],
+   "descriptions": [
+    "使你的神圣法术造成爆击的几率提高1%。",
+    "使你的神圣法术造成爆击的几率提高2%。",
+    "使你的神圣法术造成爆击的几率提高3%。",
+    "使你的神圣法术造成爆击的几率提高4%。",
+    "使你的神圣法术造成爆击的几率提高5%。"
+   ]
+  },
+  {
+   "id": 105864,
+   "tree": 1,
+   "treeId": 56,
+   "row": 1,
+   "col": 1,
+   "tierReq": 5,
+   "maxRank": 5,
+   "name": "法术屏障",
+   "icon": "spell_holy_spellwarding",
+   "spellId": 27900,
+   "requires": [],
+   "descriptions": [
+    "使你受到的所有法术伤害降低2%。",
+    "使你受到的所有法术伤害降低4%。",
+    "使你受到的所有法术伤害降低6%。",
+    "使你受到的所有法术伤害降低8%。",
+    "使你受到的所有法术伤害降低10%。"
+   ]
+  },
+  {
+   "id": 105863,
+   "tree": 1,
+   "treeId": 56,
+   "row": 1,
+   "col": 2,
+   "tierReq": 5,
+   "maxRank": 5,
+   "name": "神圣之怒",
+   "icon": "spell_holy_sealofwrath",
+   "spellId": 18530,
+   "requires": [],
+   "descriptions": [
+    "使你的惩击、神圣之火、治疗术和强效治疗术的施法时间缩短0.1秒。",
+    "使你的惩击、神圣之火、治疗术和强效治疗术的施法时间缩短0.2秒。",
+    "使你的惩击、神圣之火、治疗术和强效治疗术的施法时间缩短0.3秒。",
+    "使你的惩击、神圣之火、治疗术和强效治疗术的施法时间缩短0.4秒。",
+    "使你的惩击、神圣之火、治疗术和强效治疗术的施法时间缩短0.5秒。"
+   ]
+  },
+  {
+   "id": 105862,
+   "tree": 1,
+   "treeId": 56,
+   "row": 2,
+   "col": 0,
+   "tierReq": 10,
+   "maxRank": 1,
+   "name": "神圣新星",
+   "icon": "spell_holy_holynova",
+   "spellId": 15237,
+   "requires": [],
+   "descriptions": [
+    "在施法者周围引发神圣光芒爆炸，对27码内所有敌方目标造成27点神圣伤害，并为10码内所有小队成员恢复51点生命值。这些效果不产生威胁值。"
+   ]
+  },
+  {
+   "id": 105861,
+   "tree": 1,
+   "treeId": 56,
+   "row": 2,
+   "col": 1,
+   "tierReq": 10,
+   "maxRank": 3,
+   "name": "神恩回复",
+   "icon": "spell_holy_blessedrecovery",
+   "spellId": 27811,
+   "requires": [],
+   "descriptions": [
+    "在遭受近战或远程爆击，或单次受到的伤害超过最大生命值30%后，在6秒内恢复相当于所受伤害8%的生命值。刷新该效果时会保留剩余治疗量。",
+    "在遭受近战或远程爆击，或单次受到的伤害超过最大生命值30%后，在6秒内恢复相当于所受伤害17%的生命值。刷新该效果时会保留剩余治疗量。",
+    "在遭受近战或远程爆击，或单次受到的伤害超过最大生命值30%后，在6秒内恢复相当于所受伤害25%的生命值。刷新该效果时会保留剩余治疗量。"
+   ]
+  },
+  {
+   "id": 105860,
+   "tree": 1,
+   "treeId": 56,
+   "row": 2,
+   "col": 3,
+   "tierReq": 10,
+   "maxRank": 3,
+   "name": "灵感",
+   "icon": "spell_holy_layonhands",
+   "spellId": 14892,
+   "requires": [],
+   "descriptions": [
+    "你的非周期性治疗爆击会使目标的护甲值提高8%，持续15秒。",
+    "你的非周期性治疗爆击会使目标的护甲值提高17%，持续15秒。",
+    "你的非周期性治疗爆击会使目标的护甲值提高25%，持续15秒。"
+   ]
+  },
+  {
+   "id": 105859,
+   "tree": 1,
+   "treeId": 56,
+   "row": 3,
+   "col": 0,
+   "tierReq": 15,
+   "maxRank": 2,
+   "name": "神圣延伸",
+   "icon": "spell_holy_purify",
+   "spellId": 27789,
+   "requires": [],
+   "descriptions": [
+    "使你的惩击和神圣之火的射程、治疗祷言和神圣新星的作用半径提高10%。",
+    "使你的惩击和神圣之火的射程、治疗祷言和神圣新星的作用半径提高20%。"
+   ]
+  },
+  {
+   "id": 105858,
+   "tree": 1,
+   "treeId": 56,
+   "row": 3,
+   "col": 1,
+   "tierReq": 15,
+   "maxRank": 3,
+   "name": "强化治疗术",
+   "icon": "spell_holy_heal02",
+   "spellId": 14912,
+   "requires": [],
+   "descriptions": [
+    "使你的次级治疗术、治疗术、强效治疗术、苦修和愈合祷言的法力消耗降低5%。",
+    "使你的次级治疗术、治疗术、强效治疗术、苦修和愈合祷言的法力消耗降低10%。",
+    "使你的次级治疗术、治疗术、强效治疗术、苦修和愈合祷言的法力消耗降低15%。"
+   ]
+  },
+  {
+   "id": 105857,
+   "tree": 1,
+   "treeId": 56,
+   "row": 3,
+   "col": 2,
+   "tierReq": 15,
+   "maxRank": 2,
+   "name": "灼热之光",
+   "icon": "spell_holy_searinglightpriest",
+   "spellId": 14909,
+   "requires": [
+    {
+     "id": 105863,
+     "rank": 5
+    }
+   ],
+   "descriptions": [
+    "使你造成的神圣伤害提高2%，并且每次神圣之火造成周期性伤害时，有5%的几率使你的下一个神圣新星不消耗法力值。",
+    "使你造成的神圣伤害提高5%，并且每次神圣之火造成周期性伤害时，有10%的几率使你的下一个神圣新星不消耗法力值。"
+   ]
+  },
+  {
+   "id": 105856,
+   "tree": 1,
+   "treeId": 56,
+   "row": 3,
+   "col": 3,
+   "tierReq": 15,
+   "maxRank": 1,
+   "name": "神圣联结",
+   "icon": "spell_holy_blindingheal",
+   "spellId": 1328569,
+   "requires": [],
+   "descriptions": [
+    "每当你用快速治疗为自己以外的目标恢复生命值时，你也会获得相当于该次治疗量50%的治疗。该治疗不会产生威胁值。"
+   ]
+  },
+  {
+   "id": 105855,
+   "tree": 1,
+   "treeId": 56,
+   "row": 4,
+   "col": 0,
+   "tierReq": 20,
+   "maxRank": 2,
+   "name": "圣光连祷",
+   "icon": "inv_scroll_07",
+   "spellId": 1317006,
+   "requires": [],
+   "descriptions": [
+    "当你施放治疗法术时，若你上一次施放的是不同的治疗法术，则获得相当于本次法术基础法力消耗5%的法力值。",
+    "当你施放治疗法术时，若你上一次施放的是不同的治疗法术，则获得相当于本次法术基础法力消耗10%的法力值。"
+   ]
+  },
+  {
+   "id": 105854,
+   "tree": 1,
+   "treeId": 56,
+   "row": 4,
+   "col": 1,
+   "tierReq": 20,
+   "maxRank": 1,
+   "name": "救赎之魂",
+   "icon": "inv_enchant_essenceeternallarge",
+   "spellId": 20711,
+   "requires": [],
+   "descriptions": [
+    "在死亡时，牧师变成一个救赎之魂，持续15秒。救赎之魂无法移动、攻击，也不会受到任何法术或效果的影响。在这个形态下，牧师可以施放任何治疗法术，不需消耗任何法力值。当救赎之魂效果结束时，牧师死亡。"
+   ]
+  },
+  {
+   "id": 105853,
+   "tree": 1,
+   "treeId": 56,
+   "row": 4,
+   "col": 2,
+   "tierReq": 20,
+   "maxRank": 5,
+   "name": "精神指引",
+   "icon": "spell_holy_spiritualguidence",
+   "spellId": 14901,
+   "requires": [],
+   "descriptions": [
+    "使你的法术治疗量最多提高相当于你精神总值的5%，法术伤害最多提高相当于你精神总值的1%。",
+    "使你的法术治疗量最多提高相当于你精神总值的10%，法术伤害最多提高相当于你精神总值的3%。",
+    "使你的法术治疗量最多提高相当于你精神总值的15%，法术伤害最多提高相当于你精神总值的5%。",
+    "使你的法术治疗量最多提高相当于你精神总值的20%，法术伤害最多提高相当于你精神总值的6%。",
+    "使你的法术治疗量最多提高相当于你精神总值的25%，法术伤害最多提高相当于你精神总值的8%。"
+   ]
+  },
+  {
+   "id": 105852,
+   "tree": 1,
+   "treeId": 56,
+   "row": 5,
+   "col": 2,
+   "tierReq": 25,
+   "maxRank": 3,
+   "name": "精神治疗",
+   "icon": "spell_nature_moonglow",
+   "spellId": 14898,
+   "requires": [],
+   "descriptions": [
+    "使你的法术治疗量提高3%。",
+    "使你的法术治疗量提高7%。",
+    "使你的法术治疗量提高10%。"
+   ]
+  },
+  {
+   "id": 105851,
+   "tree": 1,
+   "treeId": 56,
+   "row": 6,
+   "col": 1,
+   "tierReq": 30,
+   "maxRank": 1,
+   "name": "愈合祷言",
+   "icon": "spell_holy_prayerofmendingtga",
+   "spellId": 401859,
+   "requires": [
+    {
+     "id": 105854,
+     "rank": 1
+    }
+   ],
+   "descriptions": [
+    "向目标施加一个法术，在该目标下一次受到伤害或获得非周期性治疗时为其恢复172点生命值。这个治疗效果发生之后，愈合祷言会转移到20码范围内的小队或团队成员身上。最多可以转移5次，每次转移之后持续30秒。每个施法者在同一时间内只能在一名目标身上施放该法术。"
+   ]
+  },
+  {
+   "id": 110851,
+   "tree": 2,
+   "treeId": 78,
+   "row": 0,
+   "col": 0,
+   "tierReq": 0,
+   "maxRank": 5,
+   "name": "暗影集中",
+   "icon": "spell_shadow_burningspirit",
+   "spellId": 15260,
+   "requires": [],
+   "descriptions": [
+    "使你的暗影法术命中几率提高1%。",
+    "使你的暗影法术命中几率提高2%。",
+    "使你的暗影法术命中几率提高3%。",
+    "使你的暗影法术命中几率提高4%。",
+    "使你的暗影法术命中几率提高5%。"
+   ]
+  },
+  {
+   "id": 105832,
+   "tree": 2,
+   "treeId": 78,
+   "row": 0,
+   "col": 1,
+   "tierReq": 0,
+   "maxRank": 5,
+   "name": "昏阙",
+   "icon": "spell_shadow_gathershadows",
+   "spellId": 15326,
+   "requires": [],
+   "descriptions": [
+    "使你的暗影系伤害性法术有2%的几率令目标昏迷3秒。",
+    "使你的暗影系伤害性法术有4%的几率令目标昏迷3秒。",
+    "使你的暗影系伤害性法术有6%的几率令目标昏迷3秒。",
+    "使你的暗影系伤害性法术有8%的几率令目标昏迷3秒。",
+    "使你的暗影系伤害性法术有10%的几率令目标昏迷3秒。"
+   ]
+  },
+  {
+   "id": 105833,
+   "tree": 2,
+   "treeId": 78,
+   "row": 0,
+   "col": 2,
+   "tierReq": 0,
+   "maxRank": 5,
+   "name": "精神分流",
+   "icon": "spell_shadow_requiem",
+   "spellId": 15270,
+   "requires": [],
+   "descriptions": [
+    "消灭能为你提供经验值或荣誉值的目标后，或受你的吸血鬼的拥抱影响的敌人死亡时，你有20%的几率使精神提高100%，持续15秒。在此期间，你在施法时仍可保持50%的法力恢复速度。",
+    "消灭能为你提供经验值或荣誉值的目标后，或受你的吸血鬼的拥抱影响的敌人死亡时，你有40%的几率使精神提高100%，持续15秒。在此期间，你在施法时仍可保持50%的法力恢复速度。",
+    "消灭能为你提供经验值或荣誉值的目标后，或受你的吸血鬼的拥抱影响的敌人死亡时，你有60%的几率使精神提高100%，持续15秒。在此期间，你在施法时仍可保持50%的法力恢复速度。",
+    "消灭能为你提供经验值或荣誉值的目标后，或受你的吸血鬼的拥抱影响的敌人死亡时，你有80%的几率使精神提高100%，持续15秒。在此期间，你在施法时仍可保持50%的法力恢复速度。",
+    "消灭能为你提供经验值或荣誉值的目标后，或受你的吸血鬼的拥抱影响的敌人死亡时，你有100%的几率使精神提高100%，持续15秒。在此期间，你在施法时仍可保持50%的法力恢复速度。"
+   ]
+  },
+  {
+   "id": 105831,
+   "tree": 2,
+   "treeId": 78,
+   "row": 1,
+   "col": 0,
+   "tierReq": 5,
+   "maxRank": 5,
+   "name": "强化心灵震爆",
+   "icon": "spell_shadow_unholyfrenzy",
+   "spellId": 15273,
+   "requires": [],
+   "descriptions": [
+    "使你的心灵震爆的冷却时间减少0.5秒。",
+    "使你的心灵震爆的冷却时间减少1秒。",
+    "使你的心灵震爆的冷却时间减少1.5秒。",
+    "使你的心灵震爆的冷却时间减少2秒。",
+    "使你的心灵震爆的冷却时间减少2.5秒。"
+   ]
+  },
+  {
+   "id": 105830,
+   "tree": 2,
+   "treeId": 78,
+   "row": 1,
+   "col": 2,
+   "tierReq": 5,
+   "maxRank": 2,
+   "name": "强化暗言术：痛",
+   "icon": "spell_shadow_shadowwordpain",
+   "spellId": 15275,
+   "requires": [],
+   "descriptions": [
+    "使你的暗言术：痛的持续时间延长3秒。",
+    "使你的暗言术：痛的持续时间延长6秒。"
+   ]
+  },
+  {
+   "id": 105829,
+   "tree": 2,
+   "treeId": 78,
+   "row": 1,
+   "col": 3,
+   "tierReq": 5,
+   "maxRank": 2,
+   "name": "暗影延伸",
+   "icon": "spell_shadow_chilltouch",
+   "spellId": 17322,
+   "requires": [],
+   "descriptions": [
+    "使你的暗影系伤害性法术的射程提高10%。",
+    "使你的暗影系伤害性法术的射程提高20%。"
+   ]
+  },
+  {
+   "id": 105828,
+   "tree": 2,
+   "treeId": 78,
+   "row": 2,
+   "col": 1,
+   "tierReq": 10,
+   "maxRank": 2,
+   "name": "强化心灵尖啸",
+   "icon": "spell_shadow_psychicscream",
+   "spellId": 15392,
+   "requires": [
+    {
+     "id": 105832,
+     "rank": 5
+    }
+   ],
+   "descriptions": [
+    "使你的心灵尖啸的冷却时间减少2秒。",
+    "使你的心灵尖啸的冷却时间减少4秒。"
+   ]
+  },
+  {
+   "id": 105826,
+   "tree": 2,
+   "treeId": 78,
+   "row": 2,
+   "col": 2,
+   "tierReq": 10,
+   "maxRank": 1,
+   "name": "精神鞭笞",
+   "icon": "spell_shadow_siphonmana",
+   "spellId": 15407,
+   "requires": [],
+   "descriptions": [
+    "以暗影能量冲击目标的心灵，在3秒内造成63点暗影伤害，并使其移动速度降低50%。"
+   ]
+  },
+  {
+   "id": 105825,
+   "tree": 2,
+   "treeId": 78,
+   "row": 2,
+   "col": 3,
+   "tierReq": 10,
+   "maxRank": 2,
+   "name": "强化精神鞭笞",
+   "icon": "spell_shadow_soulleech_2",
+   "spellId": 1225139,
+   "requires": [
+    {
+     "id": 105826,
+     "rank": 1
+    }
+   ],
+   "descriptions": [
+    "精神鞭笞每次造成的伤害都比前一次提高10%。",
+    "精神鞭笞每次造成的伤害都比前一次提高20%。"
+   ]
+  },
+  {
+   "id": 105823,
+   "tree": 2,
+   "treeId": 78,
+   "row": 3,
+   "col": 0,
+   "tierReq": 15,
+   "maxRank": 5,
+   "name": "黑暗启发",
+   "icon": "spell_warlock_demonsoul",
+   "spellId": 1326159,
+   "requires": [],
+   "descriptions": [
+    "你的心灵震爆和完整引导的精神鞭笞会触发黑暗启发，使你和小队成员的精神提高3%，持续10秒。",
+    "你的心灵震爆和完整引导的精神鞭笞会触发黑暗启发，使你和小队成员的精神提高6%，持续10秒。",
+    "你的心灵震爆和完整引导的精神鞭笞会触发黑暗启发，使你和小队成员的精神提高9%，持续10秒。",
+    "你的心灵震爆和完整引导的精神鞭笞会触发黑暗启发，使你和小队成员的精神提高12%，持续10秒。",
+    "你的心灵震爆和完整引导的精神鞭笞会触发黑暗启发，使你和小队成员的精神提高15%，持续10秒。"
+   ]
+  },
+  {
+   "id": 105820,
+   "tree": 2,
+   "treeId": 78,
+   "row": 3,
+   "col": 1,
+   "tierReq": 15,
+   "maxRank": 1,
+   "name": "吸血鬼的拥抱",
+   "icon": "spell_shadow_unsummonbuilding",
+   "spellId": 15286,
+   "requires": [],
+   "descriptions": [
+    "暗影能量笼罩你的目标，使所有小队成员获得治疗，治疗量相当于你造成的暗影法术伤害的10%。效果持续30秒。此效果对你自身的治疗量提高100%。"
+   ]
+  },
+  {
+   "id": 105821,
+   "tree": 2,
+   "treeId": 78,
+   "row": 3,
+   "col": 2,
+   "tierReq": 15,
+   "maxRank": 3,
+   "name": "暗影之波",
+   "icon": "spell_shadow_blackplague",
+   "spellId": 15257,
+   "requires": [],
+   "descriptions": [
+    "你的暗影伤害法术有33%的几率使目标受到的来自你的暗影伤害提高2%，持续15秒，最多叠加5次。",
+    "你的暗影伤害法术有67%的几率使目标受到的来自你的暗影伤害提高2%，持续15秒，最多叠加5次。",
+    "你的暗影伤害法术有100%的几率使目标受到的来自你的暗影伤害提高2%，持续15秒，最多叠加5次。"
+   ]
+  },
+  {
+   "id": 105824,
+   "tree": 2,
+   "treeId": 78,
+   "row": 4,
+   "col": 0,
+   "tierReq": 20,
+   "maxRank": 1,
+   "name": "沉默",
+   "icon": "spell_shadow_impphaseshift",
+   "spellId": 15487,
+   "requires": [],
+   "descriptions": [
+    "使目标沉默，在5秒内无法施法，并打断其施法，持续3秒。"
+   ]
+  },
+  {
+   "id": 105819,
+   "tree": 2,
+   "treeId": 78,
+   "row": 4,
+   "col": 2,
+   "tierReq": 20,
+   "maxRank": 2,
+   "name": "噬灵传染",
+   "icon": "spell_shadow_devouringplague.",
+   "spellId": 1309950,
+   "requires": [],
+   "descriptions": [
+    "使你的噬灵瘟疫的法力值消耗降低25%。 受到噬灵瘟疫影响的目标死亡时，瘟疫会传播给5码内的2名附近敌人，并保留剩余持续时间。",
+    "使你的噬灵瘟疫的法力值消耗降低50%。 受到噬灵瘟疫影响的目标死亡时，瘟疫会传播给10码内的2名附近敌人，并保留剩余持续时间。"
+   ]
+  },
+  {
+   "id": 110854,
+   "tree": 2,
+   "treeId": 78,
+   "row": 5,
+   "col": 0,
+   "tierReq": 25,
+   "maxRank": 2,
+   "name": "提早离世",
+   "icon": "spell_shadow_demonicfortitude",
+   "spellId": 1310076,
+   "requires": [],
+   "descriptions": [
+    "对生命值等于或低于20%的目标，使暗言术：灭的爆击几率提高15%。",
+    "对生命值等于或低于20%的目标，使暗言术：灭的爆击几率提高30%。"
+   ]
+  },
+  {
+   "id": 105818,
+   "tree": 2,
+   "treeId": 78,
+   "row": 5,
+   "col": 2,
+   "tierReq": 25,
+   "maxRank": 5,
+   "name": "黑暗",
+   "icon": "spell_shadow_twilight",
+   "spellId": 15259,
+   "requires": [],
+   "descriptions": [
+    "你造成的暗影伤害提高2%。",
+    "你造成的暗影伤害提高4%。",
+    "你造成的暗影伤害提高6%。",
+    "你造成的暗影伤害提高8%。",
+    "你造成的暗影伤害提高10%。"
+   ]
+  },
+  {
+   "id": 105817,
+   "tree": 2,
+   "treeId": 78,
+   "row": 6,
+   "col": 1,
+   "tierReq": 30,
+   "maxRank": 1,
+   "name": "暗影形态",
+   "icon": "spell_shadow_shadowform",
+   "spellId": 15473,
+   "requires": [
+    {
+     "id": 105820,
+     "rank": 1
+    }
+   ],
+   "descriptions": [
+    "进入暗影形态，使你的暗影伤害提高10%，所有暗影法术消耗的法力值降低50%，暗影法术的爆击伤害加成提高100%，你受到的物理伤害降低15%。但是在此形态下，你无法施放治疗法术。"
+   ]
+  }
+ ],
+ "skills": {
+  "note": "未列入种族专属技能；系别天赋只计入伤害/治疗技能（不挂纯功能技能），其余为分类/描述匹配，仅供参考。",
+  "lines": [
+   {
+    "id": 613,
+    "key": "discipline",
+    "name": "戒律",
+    "order": 0,
+    "icon": "spell_holy_wordfortitude"
+   },
+   {
+    "id": 56,
+    "key": "holy",
+    "name": "神圣",
+    "order": 1,
+    "icon": "spell_holy_holybolt"
+   },
+   {
+    "id": 78,
+    "key": "shadow",
+    "name": "暗影",
+    "order": 2,
+    "icon": "spell_shadow_shadowwordpain"
+   }
+  ],
+  "globalTalents": [
+   {
+    "id": 105850,
+    "name": "魔杖专精",
+    "tree": 0,
+    "row": 0,
+    "tierReq": 0,
+    "label": "魔杖"
+   },
+   {
+    "id": 105837,
+    "name": "心灵之力",
+    "tree": 0,
+    "row": 1,
+    "tierReq": 5,
+    "label": "智力"
+   },
+   {
+    "id": 105848,
+    "name": "无声消退",
+    "tree": 0,
+    "row": 1,
+    "tierReq": 5,
+    "label": "威胁/控制时长"
+   },
+   {
+    "id": 105845,
+    "name": "殉难",
+    "tree": 0,
+    "row": 1,
+    "tierReq": 5,
+    "label": "防打断"
+   },
+   {
+    "id": 105843,
+    "name": "冥想",
+    "tree": 0,
+    "row": 2,
+    "tierReq": 10,
+    "label": "法力回复"
+   },
+   {
+    "id": 105844,
+    "name": "心灵专注",
+    "tree": 0,
+    "row": 2,
+    "tierReq": 10,
+    "label": "下一个法术"
+   },
+   {
+    "id": 105836,
+    "name": "能量灌注",
+    "tree": 0,
+    "row": 6,
+    "tierReq": 30,
+    "label": "目标法术增益"
+   },
+   {
+    "id": 105867,
+    "name": "暮光专注",
+    "tree": 1,
+    "row": 0,
+    "tierReq": 0,
+    "label": "防打断"
+   },
+   {
+    "id": 105864,
+    "name": "法术屏障",
+    "tree": 1,
+    "row": 1,
+    "tierReq": 5,
+    "label": "受到法术伤害"
+   },
+   {
+    "id": 105861,
+    "name": "神恩回复",
+    "tree": 1,
+    "row": 2,
+    "tierReq": 10,
+    "label": "受击自愈"
+   },
+   {
+    "id": 105833,
+    "name": "精神分流",
+    "tree": 2,
+    "row": 0,
+    "tierReq": 0,
+    "label": "精神"
+   }
+  ],
+  "groups": [
+   {
+    "id": "56-585",
+    "line": 56,
+    "name": "惩击",
+    "icon": "spell_holy_holysmite",
+    "kind": "trainer",
+    "school": "holy",
+    "tags": [
+     "damage",
+     "holy"
+    ],
+    "learnLevel": 1,
+    "talentLevel": null,
+    "levels": [
+     1,
+     6,
+     14,
+     22,
+     30,
+     38,
+     46,
+     54
+    ],
+    "talent": null,
+    "relatedTalents": [
+     {
+      "id": 110853,
+      "name": "圣光之力",
+      "tree": 0,
+      "row": 0,
+      "tierReq": 0,
+      "granted": false,
+      "labels": [
+       "描述提及"
+      ]
+     },
+     {
+      "id": 110852,
+      "name": "神圣精准",
+      "tree": 0,
+      "row": 1,
+      "tierReq": 5,
+      "granted": false,
+      "labels": [
+       "全部神圣法术"
+      ]
+     },
+     {
+      "id": 105842,
+      "name": "精神敏锐",
+      "tree": 0,
+      "row": 2,
+      "tierReq": 10,
+      "granted": false,
+      "labels": [
+       "描述提及"
+      ]
+     },
+     {
+      "id": 110855,
+      "name": "神圣专精",
+      "tree": 1,
+      "row": 0,
+      "tierReq": 0,
+      "granted": false,
+      "labels": [
+       "全部神圣法术"
+      ]
+     },
+     {
+      "id": 105863,
+      "name": "神圣之怒",
+      "tree": 1,
+      "row": 1,
+      "tierReq": 5,
+      "granted": false,
+      "labels": [
+       "描述提及"
+      ]
+     },
+     {
+      "id": 105857,
+      "name": "灼热之光",
+      "tree": 1,
+      "row": 3,
+      "tierReq": 15,
+      "granted": false,
+      "labels": [
+       "神圣伤害"
+      ]
+     },
+     {
+      "id": 105859,
+      "name": "神圣延伸",
+      "tree": 1,
+      "row": 3,
+      "tierReq": 15,
+      "granted": false,
+      "labels": [
+       "描述提及"
+      ]
+     },
+     {
+      "id": 105853,
+      "name": "精神指引",
+      "tree": 1,
+      "row": 4,
+      "tierReq": 20,
+      "granted": false,
+      "labels": [
+       "伤害法术"
+      ]
+     }
+    ],
+    "ranks": [
+     {
+      "level": 1,
+      "rank": 1,
+      "spellId": 585,
+      "acq": "2",
+      "description": "对单体目标造成15点神圣伤害。",
+      "talentName": null
+     },
+     {
+      "level": 6,
+      "rank": 2,
+      "spellId": 591,
+      "acq": "0",
+      "description": "对单体目标造成27点神圣伤害。",
+      "talentName": null
+     },
+     {
+      "level": 14,
+      "rank": 3,
+      "spellId": 598,
+      "acq": "0",
+      "description": "对单体目标造成45点神圣伤害。",
+      "talentName": null
+     },
+     {
+      "level": 22,
+      "rank": 4,
+      "spellId": 984,
+      "acq": "0",
+      "description": "对单体目标造成60点神圣伤害。",
+      "talentName": null
+     },
+     {
+      "level": 30,
+      "rank": 5,
+      "spellId": 1004,
+      "acq": "0",
+      "description": "对单体目标造成81点神圣伤害。",
+      "talentName": null
+     },
+     {
+      "level": 38,
+      "rank": 6,
+      "spellId": 6060,
+      "acq": "0",
+      "description": "对单体目标造成94点神圣伤害。",
+      "talentName": null
+     },
+     {
+      "level": 46,
+      "rank": 7,
+      "spellId": 10933,
+      "acq": "0",
+      "description": "对单体目标造成126点神圣伤害。",
+      "talentName": null
+     },
+     {
+      "level": 54,
+      "rank": 8,
+      "spellId": 10934,
+      "acq": "0",
+      "description": "对单体目标造成170点神圣伤害。",
+      "talentName": null
+     }
+    ]
+   },
+   {
+    "id": "56-2050",
+    "line": 56,
+    "name": "次级治疗术",
+    "icon": "spell_holy_lesserheal",
+    "kind": "trainer",
+    "school": "holy",
+    "tags": [
+     "direct_heal",
+     "heal",
+     "holy"
+    ],
+    "learnLevel": 1,
+    "talentLevel": null,
+    "levels": [
+     1,
+     4,
+     10
+    ],
+    "talent": null,
+    "relatedTalents": [
+     {
+      "id": 105835,
+      "name": "新生希望",
+      "tree": 0,
+      "row": 4,
+      "tierReq": 20,
+      "granted": false,
+      "labels": [
+       "描述提及"
+      ]
+     },
+     {
+      "id": 105840,
+      "name": "神圣庇护",
+      "tree": 0,
+      "row": 5,
+      "tierReq": 25,
+      "granted": false,
+      "labels": [
+       "直接治疗"
+      ]
+     },
+     {
+      "id": 110855,
+      "name": "神圣专精",
+      "tree": 1,
+      "row": 0,
+      "tierReq": 0,
+      "granted": false,
+      "labels": [
+       "全部神圣法术"
+      ]
+     },
+     {
+      "id": 105860,
+      "name": "灵感",
+      "tree": 1,
+      "row": 2,
+      "tierReq": 10,
+      "granted": false,
+      "labels": [
+       "直接治疗"
+      ]
+     },
+     {
+      "id": 105858,
+      "name": "强化治疗术",
+      "tree": 1,
+      "row": 3,
+      "tierReq": 15,
+      "granted": false,
+      "labels": [
+       "描述提及"
+      ]
+     },
+     {
+      "id": 105855,
+      "name": "圣光连祷",
+      "tree": 1,
+      "row": 4,
+      "tierReq": 20,
+      "granted": false,
+      "labels": [
+       "治疗法术"
+      ]
+     },
+     {
+      "id": 105854,
+      "name": "救赎之魂",
+      "tree": 1,
+      "row": 4,
+      "tierReq": 20,
+      "granted": false,
+      "labels": [
+       "治疗法术"
+      ]
+     },
+     {
+      "id": 105853,
+      "name": "精神指引",
+      "tree": 1,
+      "row": 4,
+      "tierReq": 20,
+      "granted": false,
+      "labels": [
+       "治疗法术"
+      ]
+     },
+     {
+      "id": 105852,
+      "name": "精神治疗",
+      "tree": 1,
+      "row": 5,
+      "tierReq": 25,
+      "granted": false,
+      "labels": [
+       "治疗法术"
+      ]
+     }
+    ],
+    "ranks": [
+     {
+      "level": 1,
+      "rank": 1,
+      "spellId": 2050,
+      "acq": "2",
+      "description": "治疗目标，恢复51点生命值。",
+      "talentName": null
+     },
+     {
+      "level": 4,
+      "rank": 2,
+      "spellId": 2052,
+      "acq": "0",
+      "description": "治疗目标，恢复94点生命值。",
+      "talentName": null
+     },
+     {
+      "level": 10,
+      "rank": 3,
+      "spellId": 2053,
+      "acq": "0",
+      "description": "治疗目标，恢复163点生命值。",
+      "talentName": null
+     }
+    ]
+   },
+   {
+    "id": "56-139",
+    "line": 56,
+    "name": "恢复",
+    "icon": "spell_holy_renew",
+    "kind": "trainer",
+    "school": "holy",
+    "tags": [
+     "heal",
+     "holy",
+     "instant"
+    ],
+    "learnLevel": 8,
+    "talentLevel": null,
+    "levels": [
+     8,
+     14,
+     20,
+     26,
+     32,
+     38,
+     44,
+     50,
+     56,
+     60
+    ],
+    "talent": null,
+    "relatedTalents": [
+     {
+      "id": 105849,
+      "name": "双生戒律",
+      "tree": 0,
+      "row": 0,
+      "tierReq": 0,
+      "granted": false,
+      "labels": [
+       "瞬发法术"
+      ]
+     },
+     {
+      "id": 105842,
+      "name": "精神敏锐",
+      "tree": 0,
+      "row": 2,
+      "tierReq": 10,
+      "granted": false,
+      "labels": [
+       "瞬发法术"
+      ]
+     },
+     {
+      "id": 105866,
+      "name": "强化恢复",
+      "tree": 1,
+      "row": 0,
+      "tierReq": 0,
+      "granted": false,
+      "labels": [
+       "描述提及"
+      ]
+     },
+     {
+      "id": 110855,
+      "name": "神圣专精",
+      "tree": 1,
+      "row": 0,
+      "tierReq": 0,
+      "granted": false,
+      "labels": [
+       "全部神圣法术"
+      ]
+     },
+     {
+      "id": 105855,
+      "name": "圣光连祷",
+      "tree": 1,
+      "row": 4,
+      "tierReq": 20,
+      "granted": false,
+      "labels": [
+       "治疗法术"
+      ]
+     },
+     {
+      "id": 105854,
+      "name": "救赎之魂",
+      "tree": 1,
+      "row": 4,
+      "tierReq": 20,
+      "granted": false,
+      "labels": [
+       "治疗法术"
+      ]
+     },
+     {
+      "id": 105853,
+      "name": "精神指引",
+      "tree": 1,
+      "row": 4,
+      "tierReq": 20,
+      "granted": false,
+      "labels": [
+       "治疗法术"
+      ]
+     },
+     {
+      "id": 105852,
+      "name": "精神治疗",
+      "tree": 1,
+      "row": 5,
+      "tierReq": 25,
+      "granted": false,
+      "labels": [
+       "治疗法术"
+      ]
+     }
+    ],
+    "ranks": [
+     {
+      "level": 8,
+      "rank": 1,
+      "spellId": 139,
+      "acq": "0",
+      "description": "治疗目标，在15秒内恢复总计45点生命值。",
+      "talentName": null
+     },
+     {
+      "level": 14,
+      "rank": 2,
+      "spellId": 6074,
+      "acq": "0",
+      "description": "治疗目标，在15秒内恢复总计75点生命值。",
+      "talentName": null
+     },
+     {
+      "level": 20,
+      "rank": 3,
+      "spellId": 6075,
+      "acq": "0",
+      "description": "治疗目标，在15秒内恢复总计125点生命值。",
+      "talentName": null
+     },
+     {
+      "level": 26,
+      "rank": 4,
+      "spellId": 6076,
+      "acq": "0",
+      "description": "治疗目标，在15秒内恢复总计160点生命值。",
+      "talentName": null
+     },
+     {
+      "level": 32,
+      "rank": 5,
+      "spellId": 6077,
+      "acq": "0",
+      "description": "治疗目标，在15秒内恢复总计205点生命值。",
+      "talentName": null
+     },
+     {
+      "level": 38,
+      "rank": 6,
+      "spellId": 6078,
+      "acq": "0",
+      "description": "治疗目标，在15秒内恢复总计270点生命值。",
+      "talentName": null
+     },
+     {
+      "level": 44,
+      "rank": 7,
+      "spellId": 10927,
+      "acq": "0",
+      "description": "治疗目标，在15秒内恢复总计370点生命值。",
+      "talentName": null
+     },
+     {
+      "level": 50,
+      "rank": 8,
+      "spellId": 10928,
+      "acq": "0",
+      "description": "治疗目标，在15秒内恢复总计510点生命值。",
+      "talentName": null
+     },
+     {
+      "level": 56,
+      "rank": 9,
+      "spellId": 10929,
+      "acq": "0",
+      "description": "治疗目标，在15秒内恢复总计670点生命值。",
+      "talentName": null
+     },
+     {
+      "level": 60,
+      "rank": 10,
+      "spellId": 25315,
+      "acq": "0",
+      "description": "治疗目标，在15秒内恢复总计830点生命值。",
+      "talentName": null
+     }
+    ]
+   },
+   {
+    "id": "56-2006",
+    "line": 56,
+    "name": "复活术",
+    "icon": "spell_holy_resurrection",
+    "kind": "trainer",
+    "school": "holy",
+    "tags": [
+     "holy"
+    ],
+    "learnLevel": 10,
+    "talentLevel": null,
+    "levels": [
+     10,
+     22,
+     34,
+     46,
+     58
+    ],
+    "talent": null,
+    "relatedTalents": [],
+    "ranks": [
+     {
+      "level": 10,
+      "rank": 1,
+      "spellId": 2006,
+      "acq": "0",
+      "description": "复活一个死去的玩家，复活后该玩家拥有70点生命值和少量点法力值。无法在战斗中施放。",
+      "talentName": null
+     },
+     {
+      "level": 22,
+      "rank": 2,
+      "spellId": 2010,
+      "acq": "0",
+      "description": "复活一个死去的玩家，复活后该玩家拥有160点生命值和少量点法力值。无法在战斗中施放。",
+      "talentName": null
+     },
+     {
+      "level": 34,
+      "rank": 3,
+      "spellId": 10880,
+      "acq": "0",
+      "description": "复活一个死去的玩家，复活后该玩家拥有300点生命值和少量点法力值。无法在战斗中施放。",
+      "talentName": null
+     },
+     {
+      "level": 46,
+      "rank": 4,
+      "spellId": 10881,
+      "acq": "0",
+      "description": "复活一个死去的玩家，复活后该玩家拥有500点生命值和少量点法力值。无法在战斗中施放。",
+      "talentName": null
+     },
+     {
+      "level": 58,
+      "rank": 5,
+      "spellId": 20770,
+      "acq": "0",
+      "description": "复活一个死去的玩家，复活后该玩家拥有750点生命值和少量点法力值。无法在战斗中施放。",
+      "talentName": null
+     }
+    ]
+   },
+   {
+    "id": "56-528",
+    "line": 56,
+    "name": "祛病术",
+    "icon": "spell_holy_nullifydisease",
+    "kind": "trainer",
+    "school": "holy",
+    "tags": [
+     "holy",
+     "instant"
+    ],
+    "learnLevel": 14,
+    "talentLevel": null,
+    "levels": [
+     14
+    ],
+    "talent": null,
+    "relatedTalents": [
+     {
+      "id": 105842,
+      "name": "精神敏锐",
+      "tree": 0,
+      "row": 2,
+      "tierReq": 10,
+      "granted": false,
+      "labels": [
+       "瞬发法术"
+      ]
+     }
+    ],
+    "ranks": [
+     {
+      "level": 14,
+      "rank": 1,
+      "spellId": 528,
+      "acq": "0",
+      "description": "从友方目标身上移除1个疾病效果。",
+      "talentName": null
+     }
+    ]
+   },
+   {
+    "id": "56-2054",
+    "line": 56,
+    "name": "治疗术",
+    "icon": "spell_holy_heal",
+    "kind": "trainer",
+    "school": "holy",
+    "tags": [
+     "direct_heal",
+     "heal",
+     "holy"
+    ],
+    "learnLevel": 16,
+    "talentLevel": null,
+    "levels": [
+     16,
+     22,
+     28,
+     34
+    ],
+    "talent": null,
+    "relatedTalents": [
+     {
+      "id": 105835,
+      "name": "新生希望",
+      "tree": 0,
+      "row": 4,
+      "tierReq": 20,
+      "granted": false,
+      "labels": [
+       "描述提及"
+      ]
+     },
+     {
+      "id": 105840,
+      "name": "神圣庇护",
+      "tree": 0,
+      "row": 5,
+      "tierReq": 25,
+      "granted": false,
+      "labels": [
+       "直接治疗"
+      ]
+     },
+     {
+      "id": 110855,
+      "name": "神圣专精",
+      "tree": 1,
+      "row": 0,
+      "tierReq": 0,
+      "granted": false,
+      "labels": [
+       "全部神圣法术"
+      ]
+     },
+     {
+      "id": 105863,
+      "name": "神圣之怒",
+      "tree": 1,
+      "row": 1,
+      "tierReq": 5,
+      "granted": false,
+      "labels": [
+       "描述提及"
+      ]
+     },
+     {
+      "id": 105860,
+      "name": "灵感",
+      "tree": 1,
+      "row": 2,
+      "tierReq": 10,
+      "granted": false,
+      "labels": [
+       "直接治疗"
+      ]
+     },
+     {
+      "id": 105858,
+      "name": "强化治疗术",
+      "tree": 1,
+      "row": 3,
+      "tierReq": 15,
+      "granted": false,
+      "labels": [
+       "描述提及"
+      ]
+     },
+     {
+      "id": 105855,
+      "name": "圣光连祷",
+      "tree": 1,
+      "row": 4,
+      "tierReq": 20,
+      "granted": false,
+      "labels": [
+       "治疗法术"
+      ]
+     },
+     {
+      "id": 105854,
+      "name": "救赎之魂",
+      "tree": 1,
+      "row": 4,
+      "tierReq": 20,
+      "granted": false,
+      "labels": [
+       "治疗法术"
+      ]
+     },
+     {
+      "id": 105853,
+      "name": "精神指引",
+      "tree": 1,
+      "row": 4,
+      "tierReq": 20,
+      "granted": false,
+      "labels": [
+       "治疗法术"
+      ]
+     },
+     {
+      "id": 105852,
+      "name": "精神治疗",
+      "tree": 1,
+      "row": 5,
+      "tierReq": 25,
+      "granted": false,
+      "labels": [
+       "治疗法术"
+      ]
+     }
+    ],
+    "ranks": [
+     {
+      "level": 16,
+      "rank": 1,
+      "spellId": 2054,
+      "acq": "0",
+      "description": "治疗目标，恢复270点生命值。",
+      "talentName": null
+     },
+     {
+      "level": 22,
+      "rank": 2,
+      "spellId": 2055,
+      "acq": "0",
+      "description": "治疗目标，恢复375点生命值。",
+      "talentName": null
+     },
+     {
+      "level": 28,
+      "rank": 3,
+      "spellId": 6063,
+      "acq": "0",
+      "description": "治疗目标，恢复523点生命值。",
+      "talentName": null
+     },
+     {
+      "level": 34,
+      "rank": 4,
+      "spellId": 6064,
+      "acq": "0",
+      "description": "治疗目标，恢复651点生命值。",
+      "talentName": null
+     }
+    ]
+   },
+   {
+    "id": "56-2061",
+    "line": 56,
+    "name": "快速治疗",
+    "icon": "spell_holy_flashheal",
+    "kind": "trainer",
+    "school": "holy",
+    "tags": [
+     "direct_heal",
+     "heal",
+     "holy"
+    ],
+    "learnLevel": 20,
+    "talentLevel": null,
+    "levels": [
+     20,
+     26,
+     32,
+     38,
+     44,
+     50,
+     56
+    ],
+    "talent": null,
+    "relatedTalents": [
+     {
+      "id": 105835,
+      "name": "新生希望",
+      "tree": 0,
+      "row": 4,
+      "tierReq": 20,
+      "granted": false,
+      "labels": [
+       "描述提及"
+      ]
+     },
+     {
+      "id": 105840,
+      "name": "神圣庇护",
+      "tree": 0,
+      "row": 5,
+      "tierReq": 25,
+      "granted": false,
+      "labels": [
+       "直接治疗"
+      ]
+     },
+     {
+      "id": 110855,
+      "name": "神圣专精",
+      "tree": 1,
+      "row": 0,
+      "tierReq": 0,
+      "granted": false,
+      "labels": [
+       "全部神圣法术"
+      ]
+     },
+     {
+      "id": 105860,
+      "name": "灵感",
+      "tree": 1,
+      "row": 2,
+      "tierReq": 10,
+      "granted": false,
+      "labels": [
+       "直接治疗"
+      ]
+     },
+     {
+      "id": 105856,
+      "name": "神圣联结",
+      "tree": 1,
+      "row": 3,
+      "tierReq": 15,
+      "granted": false,
+      "labels": [
+       "描述提及"
+      ]
+     },
+     {
+      "id": 105855,
+      "name": "圣光连祷",
+      "tree": 1,
+      "row": 4,
+      "tierReq": 20,
+      "granted": false,
+      "labels": [
+       "治疗法术"
+      ]
+     },
+     {
+      "id": 105854,
+      "name": "救赎之魂",
+      "tree": 1,
+      "row": 4,
+      "tierReq": 20,
+      "granted": false,
+      "labels": [
+       "治疗法术"
+      ]
+     },
+     {
+      "id": 105853,
+      "name": "精神指引",
+      "tree": 1,
+      "row": 4,
+      "tierReq": 20,
+      "granted": false,
+      "labels": [
+       "治疗法术"
+      ]
+     },
+     {
+      "id": 105852,
+      "name": "精神治疗",
+      "tree": 1,
+      "row": 5,
+      "tierReq": 25,
+      "granted": false,
+      "labels": [
+       "治疗法术"
+      ]
+     }
+    ],
+    "ranks": [
+     {
+      "level": 20,
+      "rank": 1,
+      "spellId": 2061,
+      "acq": "0",
+      "description": "治疗友方目标，恢复194点生命值。",
+      "talentName": null
+     },
+     {
+      "level": 26,
+      "rank": 2,
+      "spellId": 9472,
+      "acq": "0",
+      "description": "治疗友方目标，恢复249点生命值。",
+      "talentName": null
+     },
+     {
+      "level": 32,
+      "rank": 3,
+      "spellId": 9473,
+      "acq": "0",
+      "description": "治疗友方目标，恢复312点生命值。",
+      "talentName": null
+     },
+     {
+      "level": 38,
+      "rank": 4,
+      "spellId": 9474,
+      "acq": "0",
+      "description": "治疗友方目标，恢复383点生命值。",
+      "talentName": null
+     },
+     {
+      "level": 44,
+      "rank": 5,
+      "spellId": 10915,
+      "acq": "0",
+      "description": "治疗友方目标，恢复507点生命值。",
+      "talentName": null
+     },
+     {
+      "level": 50,
+      "rank": 6,
+      "spellId": 10916,
+      "acq": "0",
+      "description": "治疗友方目标，恢复644点生命值。",
+      "talentName": null
+     },
+     {
+      "level": 56,
+      "rank": 7,
+      "spellId": 10917,
+      "acq": "0",
+      "description": "治疗友方目标，恢复825点生命值。",
+      "talentName": null
+     }
+    ]
+   },
+   {
+    "id": "56-14914",
+    "line": 56,
+    "name": "神圣之火",
+    "icon": "spell_holy_searinglight",
+    "kind": "trainer",
+    "school": "holy",
+    "tags": [
+     "damage",
+     "holy"
+    ],
+    "learnLevel": 20,
+    "talentLevel": null,
+    "levels": [
+     20,
+     24,
+     30,
+     36,
+     42,
+     48,
+     54,
+     60
+    ],
+    "talent": null,
+    "relatedTalents": [
+     {
+      "id": 110853,
+      "name": "圣光之力",
+      "tree": 0,
+      "row": 0,
+      "tierReq": 0,
+      "granted": false,
+      "labels": [
+       "描述提及"
+      ]
+     },
+     {
+      "id": 110852,
+      "name": "神圣精准",
+      "tree": 0,
+      "row": 1,
+      "tierReq": 5,
+      "granted": false,
+      "labels": [
+       "全部神圣法术"
+      ]
+     },
+     {
+      "id": 105842,
+      "name": "精神敏锐",
+      "tree": 0,
+      "row": 2,
+      "tierReq": 10,
+      "granted": false,
+      "labels": [
+       "描述提及"
+      ]
+     },
+     {
+      "id": 110855,
+      "name": "神圣专精",
+      "tree": 1,
+      "row": 0,
+      "tierReq": 0,
+      "granted": false,
+      "labels": [
+       "全部神圣法术"
+      ]
+     },
+     {
+      "id": 105863,
+      "name": "神圣之怒",
+      "tree": 1,
+      "row": 1,
+      "tierReq": 5,
+      "granted": false,
+      "labels": [
+       "描述提及"
+      ]
+     },
+     {
+      "id": 105857,
+      "name": "灼热之光",
+      "tree": 1,
+      "row": 3,
+      "tierReq": 15,
+      "granted": false,
+      "labels": [
+       "神圣伤害",
+       "描述提及"
+      ]
+     },
+     {
+      "id": 105859,
+      "name": "神圣延伸",
+      "tree": 1,
+      "row": 3,
+      "tierReq": 15,
+      "granted": false,
+      "labels": [
+       "描述提及"
+      ]
+     },
+     {
+      "id": 105853,
+      "name": "精神指引",
+      "tree": 1,
+      "row": 4,
+      "tierReq": 20,
+      "granted": false,
+      "labels": [
+       "伤害法术"
+      ]
+     }
+    ],
+    "ranks": [
+     {
+      "level": 20,
+      "rank": 1,
+      "spellId": 14914,
+      "acq": "0",
+      "description": "神圣的烈焰吞噬敌人，对其造成54点神圣伤害，并在10秒内造成20点额外的神圣伤害。",
+      "talentName": null
+     },
+     {
+      "level": 24,
+      "rank": 2,
+      "spellId": 15262,
+      "acq": "0",
+      "description": "神圣的烈焰吞噬敌人，对其造成63点神圣伤害，并在10秒内造成25点额外的神圣伤害。",
+      "talentName": null
+     },
+     {
+      "level": 30,
+      "rank": 3,
+      "spellId": 15263,
+      "acq": "0",
+      "description": "神圣的烈焰吞噬敌人，对其造成80点神圣伤害，并在10秒内造成30点额外的神圣伤害。",
+      "talentName": null
+     },
+     {
+      "level": 36,
+      "rank": 4,
+      "spellId": 15264,
+      "acq": "0",
+      "description": "神圣的烈焰吞噬敌人，对其造成92点神圣伤害，并在10秒内造成35点额外的神圣伤害。",
+      "talentName": null
+     },
+     {
+      "level": 42,
+      "rank": 5,
+      "spellId": 15265,
+      "acq": "0",
+      "description": "神圣的烈焰吞噬敌人，对其造成106点神圣伤害，并在10秒内造成45点额外的神圣伤害。",
+      "talentName": null
+     },
+     {
+      "level": 48,
+      "rank": 6,
+      "spellId": 15266,
+      "acq": "0",
+      "description": "神圣的烈焰吞噬敌人，对其造成139点神圣伤害，并在10秒内造成50点额外的神圣伤害。",
+      "talentName": null
+     },
+     {
+      "level": 54,
+      "rank": 7,
+      "spellId": 15267,
+      "acq": "0",
+      "description": "神圣的烈焰吞噬敌人，对其造成173点神圣伤害，并在10秒内造成65点额外的神圣伤害。",
+      "talentName": null
+     },
+     {
+      "level": 60,
+      "rank": 8,
+      "spellId": 15261,
+      "acq": "0",
+      "description": "神圣的烈焰吞噬敌人，对其造成208点神圣伤害，并在10秒内造成75点额外的神圣伤害。",
+      "talentName": null
+     }
+    ]
+   },
+   {
+    "id": "56-15237",
+    "line": 56,
+    "name": "神圣新星",
+    "icon": "spell_holy_holynova",
+    "kind": "talent",
+    "school": "holy",
+    "tags": [
+     "damage",
+     "direct_heal",
+     "heal",
+     "holy",
+     "instant"
+    ],
+    "learnLevel": 20,
+    "talentLevel": 20,
+    "levels": [
+     20,
+     28,
+     36,
+     44,
+     52,
+     60
+    ],
+    "talent": {
+     "id": 105862,
+     "name": "神圣新星",
+     "tree": 1,
+     "row": 2,
+     "tierReq": 10
+    },
+    "relatedTalents": [
+     {
+      "id": 105849,
+      "name": "双生戒律",
+      "tree": 0,
+      "row": 0,
+      "tierReq": 0,
+      "granted": false,
+      "labels": [
+       "瞬发法术"
+      ]
+     },
+     {
+      "id": 110852,
+      "name": "神圣精准",
+      "tree": 0,
+      "row": 1,
+      "tierReq": 5,
+      "granted": false,
+      "labels": [
+       "全部神圣法术"
+      ]
+     },
+     {
+      "id": 105842,
+      "name": "精神敏锐",
+      "tree": 0,
+      "row": 2,
+      "tierReq": 10,
+      "granted": false,
+      "labels": [
+       "瞬发法术"
+      ]
+     },
+     {
+      "id": 105840,
+      "name": "神圣庇护",
+      "tree": 0,
+      "row": 5,
+      "tierReq": 25,
+      "granted": false,
+      "labels": [
+       "直接治疗"
+      ]
+     },
+     {
+      "id": 110855,
+      "name": "神圣专精",
+      "tree": 1,
+      "row": 0,
+      "tierReq": 0,
+      "granted": false,
+      "labels": [
+       "全部神圣法术"
+      ]
+     },
+     {
+      "id": 105860,
+      "name": "灵感",
+      "tree": 1,
+      "row": 2,
+      "tierReq": 10,
+      "granted": false,
+      "labels": [
+       "直接治疗"
+      ]
+     },
+     {
+      "id": 105862,
+      "name": "神圣新星",
+      "tree": 1,
+      "row": 2,
+      "tierReq": 10,
+      "granted": true,
+      "labels": [
+       "提供"
+      ]
+     },
+     {
+      "id": 105857,
+      "name": "灼热之光",
+      "tree": 1,
+      "row": 3,
+      "tierReq": 15,
+      "granted": false,
+      "labels": [
+       "神圣伤害",
+       "描述提及"
+      ]
+     },
+     {
+      "id": 105859,
+      "name": "神圣延伸",
+      "tree": 1,
+      "row": 3,
+      "tierReq": 15,
+      "granted": false,
+      "labels": [
+       "描述提及"
+      ]
+     },
+     {
+      "id": 105855,
+      "name": "圣光连祷",
+      "tree": 1,
+      "row": 4,
+      "tierReq": 20,
+      "granted": false,
+      "labels": [
+       "治疗法术"
+      ]
+     },
+     {
+      "id": 105854,
+      "name": "救赎之魂",
+      "tree": 1,
+      "row": 4,
+      "tierReq": 20,
+      "granted": false,
+      "labels": [
+       "治疗法术"
+      ]
+     },
+     {
+      "id": 105853,
+      "name": "精神指引",
+      "tree": 1,
+      "row": 4,
+      "tierReq": 20,
+      "granted": false,
+      "labels": [
+       "伤害法术",
+       "治疗法术"
+      ]
+     },
+     {
+      "id": 105852,
+      "name": "精神治疗",
+      "tree": 1,
+      "row": 5,
+      "tierReq": 25,
+      "granted": false,
+      "labels": [
+       "治疗法术"
+      ]
+     }
+    ],
+    "ranks": [
+     {
+      "level": 20,
+      "rank": 1,
+      "spellId": 15237,
+      "acq": "0",
+      "description": "在施法者周围引发神圣光芒爆炸，对27码内所有敌方目标造成27点神圣伤害，并为10码内所有小队成员恢复51点生命值。这些效果不产生威胁值。",
+      "talentName": "神圣新星"
+     },
+     {
+      "level": 28,
+      "rank": 2,
+      "spellId": 15430,
+      "acq": "0",
+      "description": "在施法者周围引发神圣光芒爆炸，对49码内所有敌方目标造成49点神圣伤害，并为10码内所有小队成员恢复82点生命值。这些效果不产生威胁值。 每次神圣之火造成伤害时，你有5%的几率使下一个神圣新星不消耗法力值。",
+      "talentName": null
+     },
+     {
+      "level": 36,
+      "rank": 3,
+      "spellId": 15431,
+      "acq": "0",
+      "description": "在施法者周围引发神圣光芒爆炸，对75码内所有敌方目标造成75点神圣伤害，并为10码内所有小队成员恢复116点生命值。这些效果不产生威胁值。 每次神圣之火造成伤害时，你有5%的几率使下一个神圣新星不消耗法力值。",
+      "talentName": null
+     },
+     {
+      "level": 44,
+      "rank": 4,
+      "spellId": 27799,
+      "acq": "0",
+      "description": "在施法者周围引发神圣光芒爆炸，对106码内所有敌方目标造成106点神圣伤害，并为10码内所有小队成员恢复159点生命值。这些效果不产生威胁值。 每次神圣之火造成伤害时，你有5%的几率使下一个神圣新星不消耗法力值。",
+      "talentName": null
+     },
+     {
+      "level": 52,
+      "rank": 5,
+      "spellId": 27800,
+      "acq": "0",
+      "description": "在施法者周围引发神圣光芒爆炸，对143码内所有敌方目标造成143点神圣伤害，并为10码内所有小队成员恢复238点生命值。这些效果不产生威胁值。 每次神圣之火造成伤害时，你有5%的几率使下一个神圣新星不消耗法力值。",
+      "talentName": null
+     },
+     {
+      "level": 60,
+      "rank": 6,
+      "spellId": 27801,
+      "acq": "0",
+      "description": "在施法者周围引发神圣光芒爆炸，对187码内所有敌方目标造成187点神圣伤害，并为10码内所有小队成员恢复311点生命值。这些效果不产生威胁值。 每次神圣之火造成伤害时，你有5%的几率使下一个神圣新星不消耗法力值。",
+      "talentName": null
+     }
+    ]
+   },
+   {
+    "id": "56-6346",
+    "line": 56,
+    "name": "防护恐惧结界",
+    "icon": "spell_holy_excorcism",
+    "kind": "trainer",
+    "school": "holy",
+    "tags": [
+     "holy",
+     "instant"
+    ],
+    "learnLevel": 20,
+    "talentLevel": null,
+    "levels": [
+     20
+    ],
+    "talent": null,
+    "relatedTalents": [
+     {
+      "id": 105842,
+      "name": "精神敏锐",
+      "tree": 0,
+      "row": 2,
+      "tierReq": 10,
+      "granted": false,
+      "labels": [
+       "瞬发法术"
+      ]
+     }
+    ],
+    "ranks": [
+     {
+      "level": 20,
+      "rank": 1,
+      "spellId": 6346,
+      "acq": "0",
+      "description": "使友方目标获得抵抗恐惧的结界。下一次对该目标施放的恐惧效果会失败并消耗结界。结界持续180秒。",
+      "talentName": null
+     }
+    ]
+   },
+   {
+    "id": "56-596",
+    "line": 56,
+    "name": "治疗祷言",
+    "icon": "spell_holy_prayerofhealing02",
+    "kind": "trainer",
+    "school": "holy",
+    "tags": [
+     "direct_heal",
+     "heal",
+     "holy"
+    ],
+    "learnLevel": 30,
+    "talentLevel": null,
+    "levels": [
+     30,
+     40,
+     50,
+     60
+    ],
+    "talent": null,
+    "relatedTalents": [
+     {
+      "id": 105840,
+      "name": "神圣庇护",
+      "tree": 0,
+      "row": 5,
+      "tierReq": 25,
+      "granted": false,
+      "labels": [
+       "直接治疗"
+      ]
+     },
+     {
+      "id": 110855,
+      "name": "神圣专精",
+      "tree": 1,
+      "row": 0,
+      "tierReq": 0,
+      "granted": false,
+      "labels": [
+       "全部神圣法术"
+      ]
+     },
+     {
+      "id": 105860,
+      "name": "灵感",
+      "tree": 1,
+      "row": 2,
+      "tierReq": 10,
+      "granted": false,
+      "labels": [
+       "直接治疗"
+      ]
+     },
+     {
+      "id": 105859,
+      "name": "神圣延伸",
+      "tree": 1,
+      "row": 3,
+      "tierReq": 15,
+      "granted": false,
+      "labels": [
+       "描述提及"
+      ]
+     },
+     {
+      "id": 105855,
+      "name": "圣光连祷",
+      "tree": 1,
+      "row": 4,
+      "tierReq": 20,
+      "granted": false,
+      "labels": [
+       "治疗法术"
+      ]
+     },
+     {
+      "id": 105854,
+      "name": "救赎之魂",
+      "tree": 1,
+      "row": 4,
+      "tierReq": 20,
+      "granted": false,
+      "labels": [
+       "治疗法术"
+      ]
+     },
+     {
+      "id": 105853,
+      "name": "精神指引",
+      "tree": 1,
+      "row": 4,
+      "tierReq": 20,
+      "granted": false,
+      "labels": [
+       "治疗法术"
+      ]
+     },
+     {
+      "id": 105852,
+      "name": "精神治疗",
+      "tree": 1,
+      "row": 5,
+      "tierReq": 25,
+      "granted": false,
+      "labels": [
+       "治疗法术"
+      ]
+     }
+    ],
+    "ranks": [
+     {
+      "level": 30,
+      "rank": 1,
+      "spellId": 596,
+      "acq": "0",
+      "description": "强大的祷言，治疗目标及其小队，回复178点生命值。小队成员必须位于目标178码范围内。",
+      "talentName": null
+     },
+     {
+      "level": 40,
+      "rank": 2,
+      "spellId": 996,
+      "acq": "0",
+      "description": "强大的祷言，治疗目标及其小队，回复265点生命值。小队成员必须位于目标265码范围内。",
+      "talentName": null
+     },
+     {
+      "level": 50,
+      "rank": 3,
+      "spellId": 10960,
+      "acq": "0",
+      "description": "强大的祷言，治疗目标及其小队，回复401点生命值。小队成员必须位于目标401码范围内。",
+      "talentName": null
+     },
+     {
+      "level": 60,
+      "rank": 4,
+      "spellId": 10961,
+      "acq": "0",
+      "description": "强大的祷言，治疗目标及其小队，回复583点生命值。小队成员必须位于目标583码范围内。",
+      "talentName": null
+     }
+    ]
+   },
+   {
+    "id": "56-552",
+    "line": 56,
+    "name": "驱除疾病",
+    "icon": "spell_nature_nullifydisease",
+    "kind": "trainer",
+    "school": "holy",
+    "tags": [
+     "holy",
+     "instant"
+    ],
+    "learnLevel": 32,
+    "talentLevel": null,
+    "levels": [
+     32
+    ],
+    "talent": null,
+    "relatedTalents": [
+     {
+      "id": 105842,
+      "name": "精神敏锐",
+      "tree": 0,
+      "row": 2,
+      "tierReq": 10,
+      "granted": false,
+      "labels": [
+       "瞬发法术"
+      ]
+     }
+    ],
+    "ranks": [
+     {
+      "level": 32,
+      "rank": 1,
+      "spellId": 552,
+      "acq": "0",
+      "description": "尝试驱散目标身上的1个疾病效果，并每5秒驱散1个疾病效果，持续20秒。",
+      "talentName": null
+     }
+    ]
+   },
+   {
+    "id": "56-724",
+    "line": 56,
+    "name": "光明之泉",
+    "icon": "spell_holy_summonlightwell",
+    "kind": "trainer",
+    "school": "holy",
+    "tags": [
+     "heal",
+     "holy"
+    ],
+    "learnLevel": 40,
+    "talentLevel": null,
+    "levels": [
+     40,
+     50,
+     60
+    ],
+    "talent": null,
+    "relatedTalents": [
+     {
+      "id": 110855,
+      "name": "神圣专精",
+      "tree": 1,
+      "row": 0,
+      "tierReq": 0,
+      "granted": false,
+      "labels": [
+       "全部神圣法术"
+      ]
+     },
+     {
+      "id": 105855,
+      "name": "圣光连祷",
+      "tree": 1,
+      "row": 4,
+      "tierReq": 20,
+      "granted": false,
+      "labels": [
+       "治疗法术"
+      ]
+     },
+     {
+      "id": 105854,
+      "name": "救赎之魂",
+      "tree": 1,
+      "row": 4,
+      "tierReq": 20,
+      "granted": false,
+      "labels": [
+       "治疗法术"
+      ]
+     },
+     {
+      "id": 105853,
+      "name": "精神指引",
+      "tree": 1,
+      "row": 4,
+      "tierReq": 20,
+      "granted": false,
+      "labels": [
+       "治疗法术"
+      ]
+     },
+     {
+      "id": 105852,
+      "name": "精神治疗",
+      "tree": 1,
+      "row": 5,
+      "tierReq": 25,
+      "granted": false,
+      "labels": [
+       "治疗法术"
+      ]
+     }
+    ],
+    "ranks": [
+     {
+      "level": 40,
+      "rank": 1,
+      "spellId": 724,
+      "acq": "0",
+      "description": "在牧师身边制造一个光明之泉。你所属的小队或团队中的友方单位可以点击光明之泉，在10秒内恢复800点生命值。被攻击会中断这个效果。光明之泉在180秒或者在被使用5次之后消失。",
+      "talentName": null
+     },
+     {
+      "level": 50,
+      "rank": 2,
+      "spellId": 27870,
+      "acq": "0",
+      "description": "在牧师身边制造一个光明之泉。你所属的小队或团队中的友方单位可以点击光明之泉，在10秒内恢复1165点生命值。被攻击会中断这个效果。光明之泉在180秒或者在被使用5次之后消失。",
+      "talentName": null
+     },
+     {
+      "level": 60,
+      "rank": 3,
+      "spellId": 27871,
+      "acq": "0",
+      "description": "在牧师身边制造一个光明之泉。你所属的小队或团队中的友方单位可以点击光明之泉，在10秒内恢复1600点生命值。被攻击会中断这个效果。光明之泉在180秒或者在被使用5次之后消失。",
+      "talentName": null
+     }
+    ]
+   },
+   {
+    "id": "56-2060",
+    "line": 56,
+    "name": "强效治疗术",
+    "icon": "spell_holy_greaterheal",
+    "kind": "trainer",
+    "school": "holy",
+    "tags": [
+     "direct_heal",
+     "heal",
+     "holy"
+    ],
+    "learnLevel": 40,
+    "talentLevel": null,
+    "levels": [
+     40,
+     46,
+     52,
+     58,
+     60
+    ],
+    "talent": null,
+    "relatedTalents": [
+     {
+      "id": 105835,
+      "name": "新生希望",
+      "tree": 0,
+      "row": 4,
+      "tierReq": 20,
+      "granted": false,
+      "labels": [
+       "描述提及"
+      ]
+     },
+     {
+      "id": 105840,
+      "name": "神圣庇护",
+      "tree": 0,
+      "row": 5,
+      "tierReq": 25,
+      "granted": false,
+      "labels": [
+       "直接治疗"
+      ]
+     },
+     {
+      "id": 110855,
+      "name": "神圣专精",
+      "tree": 1,
+      "row": 0,
+      "tierReq": 0,
+      "granted": false,
+      "labels": [
+       "全部神圣法术"
+      ]
+     },
+     {
+      "id": 105863,
+      "name": "神圣之怒",
+      "tree": 1,
+      "row": 1,
+      "tierReq": 5,
+      "granted": false,
+      "labels": [
+       "描述提及"
+      ]
+     },
+     {
+      "id": 105860,
+      "name": "灵感",
+      "tree": 1,
+      "row": 2,
+      "tierReq": 10,
+      "granted": false,
+      "labels": [
+       "直接治疗"
+      ]
+     },
+     {
+      "id": 105858,
+      "name": "强化治疗术",
+      "tree": 1,
+      "row": 3,
+      "tierReq": 15,
+      "granted": false,
+      "labels": [
+       "描述提及"
+      ]
+     },
+     {
+      "id": 105855,
+      "name": "圣光连祷",
+      "tree": 1,
+      "row": 4,
+      "tierReq": 20,
+      "granted": false,
+      "labels": [
+       "治疗法术"
+      ]
+     },
+     {
+      "id": 105854,
+      "name": "救赎之魂",
+      "tree": 1,
+      "row": 4,
+      "tierReq": 20,
+      "granted": false,
+      "labels": [
+       "治疗法术"
+      ]
+     },
+     {
+      "id": 105853,
+      "name": "精神指引",
+      "tree": 1,
+      "row": 4,
+      "tierReq": 20,
+      "granted": false,
+      "labels": [
+       "治疗法术"
+      ]
+     },
+     {
+      "id": 105852,
+      "name": "精神治疗",
+      "tree": 1,
+      "row": 5,
+      "tierReq": 25,
+      "granted": false,
+      "labels": [
+       "治疗法术"
+      ]
+     }
+    ],
+    "ranks": [
+     {
+      "level": 40,
+      "rank": 1,
+      "spellId": 2060,
+      "acq": "0",
+      "description": "施法缓慢的法术，可以为单一目标治疗844点伤害。",
+      "talentName": null
+     },
+     {
+      "level": 46,
+      "rank": 2,
+      "spellId": 10963,
+      "acq": "0",
+      "description": "施法缓慢的法术，可以为单一目标治疗1099点伤害。",
+      "talentName": null
+     },
+     {
+      "level": 52,
+      "rank": 3,
+      "spellId": 10964,
+      "acq": "0",
+      "description": "施法缓慢的法术，可以为单一目标治疗1403点伤害。",
+      "talentName": null
+     },
+     {
+      "level": 58,
+      "rank": 4,
+      "spellId": 10965,
+      "acq": "0",
+      "description": "施法缓慢的法术，可以为单一目标治疗1782点伤害。",
+      "talentName": null
+     },
+     {
+      "level": 60,
+      "rank": 5,
+      "spellId": 25314,
+      "acq": "0",
+      "description": "施法缓慢的法术，可以为单一目标治疗1960点伤害。",
+      "talentName": null
+     }
+    ]
+   },
+   {
+    "id": "56-401859",
+    "line": 56,
+    "name": "愈合祷言",
+    "icon": "spell_holy_prayerofmendingtga",
+    "kind": "talent",
+    "school": "holy",
+    "tags": [
+     "direct_heal",
+     "heal",
+     "holy",
+     "instant"
+    ],
+    "learnLevel": 40,
+    "talentLevel": 40,
+    "levels": [
+     40,
+     50,
+     60
+    ],
+    "talent": {
+     "id": 105851,
+     "name": "愈合祷言",
+     "tree": 1,
+     "row": 6,
+     "tierReq": 30
+    },
+    "relatedTalents": [
+     {
+      "id": 105849,
+      "name": "双生戒律",
+      "tree": 0,
+      "row": 0,
+      "tierReq": 0,
+      "granted": false,
+      "labels": [
+       "瞬发法术"
+      ]
+     },
+     {
+      "id": 105842,
+      "name": "精神敏锐",
+      "tree": 0,
+      "row": 2,
+      "tierReq": 10,
+      "granted": false,
+      "labels": [
+       "瞬发法术"
+      ]
+     },
+     {
+      "id": 105840,
+      "name": "神圣庇护",
+      "tree": 0,
+      "row": 5,
+      "tierReq": 25,
+      "granted": false,
+      "labels": [
+       "直接治疗"
+      ]
+     },
+     {
+      "id": 110855,
+      "name": "神圣专精",
+      "tree": 1,
+      "row": 0,
+      "tierReq": 0,
+      "granted": false,
+      "labels": [
+       "全部神圣法术"
+      ]
+     },
+     {
+      "id": 105860,
+      "name": "灵感",
+      "tree": 1,
+      "row": 2,
+      "tierReq": 10,
+      "granted": false,
+      "labels": [
+       "直接治疗"
+      ]
+     },
+     {
+      "id": 105858,
+      "name": "强化治疗术",
+      "tree": 1,
+      "row": 3,
+      "tierReq": 15,
+      "granted": false,
+      "labels": [
+       "描述提及"
+      ]
+     },
+     {
+      "id": 105855,
+      "name": "圣光连祷",
+      "tree": 1,
+      "row": 4,
+      "tierReq": 20,
+      "granted": false,
+      "labels": [
+       "治疗法术"
+      ]
+     },
+     {
+      "id": 105854,
+      "name": "救赎之魂",
+      "tree": 1,
+      "row": 4,
+      "tierReq": 20,
+      "granted": false,
+      "labels": [
+       "治疗法术"
+      ]
+     },
+     {
+      "id": 105853,
+      "name": "精神指引",
+      "tree": 1,
+      "row": 4,
+      "tierReq": 20,
+      "granted": false,
+      "labels": [
+       "治疗法术"
+      ]
+     },
+     {
+      "id": 105852,
+      "name": "精神治疗",
+      "tree": 1,
+      "row": 5,
+      "tierReq": 25,
+      "granted": false,
+      "labels": [
+       "治疗法术"
+      ]
+     },
+     {
+      "id": 105851,
+      "name": "愈合祷言",
+      "tree": 1,
+      "row": 6,
+      "tierReq": 30,
+      "granted": true,
+      "labels": [
+       "提供",
+       "描述提及"
+      ]
+     }
+    ],
+    "ranks": [
+     {
+      "level": 40,
+      "rank": 1,
+      "spellId": 401859,
+      "acq": "0",
+      "description": "向目标施加一个法术，在该目标下一次受到伤害或获得非周期性治疗时为其恢复172点生命值。这个治疗效果发生之后，愈合祷言会转移到20码范围内的小队或团队成员身上。最多可以转移5次，每次转移之后持续30秒。每个施法者在同一时间内只能在一名目标身上施放该法术。",
+      "talentName": "愈合祷言"
+     },
+     {
+      "level": 50,
+      "rank": 2,
+      "spellId": 1240826,
+      "acq": "0",
+      "description": "向目标施加一个法术，在该目标下一次受到伤害或获得非周期性治疗时为其恢复298点生命值。这个治疗效果发生之后，愈合祷言会转移到20码范围内的小队或团队成员身上。最多可以转移5次，每次转移之后持续30秒。每个施法者在同一时间内只能在一名目标身上施放该法术。",
+      "talentName": null
+     },
+     {
+      "level": 60,
+      "rank": 3,
+      "spellId": 1240827,
+      "acq": "0",
+      "description": "向目标施加一个法术，在该目标下一次受到伤害或获得非周期性治疗时为其恢复413点生命值。这个治疗效果发生之后，愈合祷言会转移到20码范围内的小队或团队成员身上。最多可以转移5次，每次转移之后持续30秒。每个施法者在同一时间内只能在一名目标身上施放该法术。",
+      "talentName": null
+     }
+    ]
+   },
+   {
+    "id": "78-401977",
+    "line": 78,
+    "name": "暗影魔",
+    "icon": "spell_shadow_shadowfiend",
+    "kind": "trainer",
+    "school": "shadow",
+    "tags": [
+     "instant",
+     "shadow"
+    ],
+    "learnLevel": 1,
+    "talentLevel": null,
+    "levels": [
+     1
+    ],
+    "talent": null,
+    "relatedTalents": [
+     {
+      "id": 105842,
+      "name": "精神敏锐",
+      "tree": 0,
+      "row": 2,
+      "tierReq": 10,
+      "granted": false,
+      "labels": [
+       "瞬发法术"
+      ]
+     }
+    ],
+    "ranks": [
+     {
+      "level": 1,
+      "rank": 1,
+      "spellId": 401977,
+      "acq": "0",
+      "description": "召唤一个暗影魔攻击目标。当暗影魔攻击时为施法者恢复5%的法力值。持续15秒。",
+      "talentName": null
+     }
+    ]
+   },
+   {
+    "id": "78-589",
+    "line": 78,
+    "name": "暗言术：痛",
+    "icon": "spell_shadow_shadowwordpain",
+    "kind": "trainer",
+    "school": "shadow",
+    "tags": [
+     "damage",
+     "instant",
+     "shadow"
+    ],
+    "learnLevel": 4,
+    "talentLevel": null,
+    "levels": [
+     4,
+     10,
+     18,
+     26,
+     34,
+     42,
+     50,
+     58
+    ],
+    "talent": null,
+    "relatedTalents": [
+     {
+      "id": 105849,
+      "name": "双生戒律",
+      "tree": 0,
+      "row": 0,
+      "tierReq": 0,
+      "granted": false,
+      "labels": [
+       "瞬发法术"
+      ]
+     },
+     {
+      "id": 110853,
+      "name": "圣光之力",
+      "tree": 0,
+      "row": 0,
+      "tierReq": 0,
+      "granted": false,
+      "labels": [
+       "描述提及"
+      ]
+     },
+     {
+      "id": 105842,
+      "name": "精神敏锐",
+      "tree": 0,
+      "row": 2,
+      "tierReq": 10,
+      "granted": false,
+      "labels": [
+       "瞬发法术"
+      ]
+     },
+     {
+      "id": 105853,
+      "name": "精神指引",
+      "tree": 1,
+      "row": 4,
+      "tierReq": 20,
+      "granted": false,
+      "labels": [
+       "伤害法术"
+      ]
+     },
+     {
+      "id": 105832,
+      "name": "昏阙",
+      "tree": 2,
+      "row": 0,
+      "tierReq": 0,
+      "granted": false,
+      "labels": [
+       "暗影伤害"
+      ]
+     },
+     {
+      "id": 110851,
+      "name": "暗影集中",
+      "tree": 2,
+      "row": 0,
+      "tierReq": 0,
+      "granted": false,
+      "labels": [
+       "全部暗影法术"
+      ]
+     },
+     {
+      "id": 105830,
+      "name": "强化暗言术：痛",
+      "tree": 2,
+      "row": 1,
+      "tierReq": 5,
+      "granted": false,
+      "labels": [
+       "描述提及"
+      ]
+     },
+     {
+      "id": 105829,
+      "name": "暗影延伸",
+      "tree": 2,
+      "row": 1,
+      "tierReq": 5,
+      "granted": false,
+      "labels": [
+       "暗影伤害"
+      ]
+     },
+     {
+      "id": 105821,
+      "name": "暗影之波",
+      "tree": 2,
+      "row": 3,
+      "tierReq": 15,
+      "granted": false,
+      "labels": [
+       "暗影伤害"
+      ]
+     },
+     {
+      "id": 105818,
+      "name": "黑暗",
+      "tree": 2,
+      "row": 5,
+      "tierReq": 25,
+      "granted": false,
+      "labels": [
+       "暗影伤害"
+      ]
+     },
+     {
+      "id": 105817,
+      "name": "暗影形态",
+      "tree": 2,
+      "row": 6,
+      "tierReq": 30,
+      "granted": false,
+      "labels": [
+       "全部暗影法术"
+      ]
+     }
+    ],
+    "ranks": [
+     {
+      "level": 4,
+      "rank": 1,
+      "spellId": 589,
+      "acq": "0",
+      "description": "黑暗的咒语，在18秒内造成总计30点暗影伤害。",
+      "talentName": null
+     },
+     {
+      "level": 10,
+      "rank": 2,
+      "spellId": 594,
+      "acq": "0",
+      "description": "黑暗的咒语，在18秒内造成总计60点暗影伤害。",
+      "talentName": null
+     },
+     {
+      "level": 18,
+      "rank": 3,
+      "spellId": 970,
+      "acq": "0",
+      "description": "黑暗的咒语，在18秒内造成总计108点暗影伤害。",
+      "talentName": null
+     },
+     {
+      "level": 26,
+      "rank": 4,
+      "spellId": 992,
+      "acq": "0",
+      "description": "黑暗的咒语，在18秒内造成总计180点暗影伤害。",
+      "talentName": null
+     },
+     {
+      "level": 34,
+      "rank": 5,
+      "spellId": 2767,
+      "acq": "0",
+      "description": "黑暗的咒语，在18秒内造成总计288点暗影伤害。",
+      "talentName": null
+     },
+     {
+      "level": 42,
+      "rank": 6,
+      "spellId": 10892,
+      "acq": "0",
+      "description": "黑暗的咒语，在18秒内造成总计426点暗影伤害。",
+      "talentName": null
+     },
+     {
+      "level": 50,
+      "rank": 7,
+      "spellId": 10893,
+      "acq": "0",
+      "description": "黑暗的咒语，在18秒内造成总计582点暗影伤害。",
+      "talentName": null
+     },
+     {
+      "level": 58,
+      "rank": 8,
+      "spellId": 10894,
+      "acq": "0",
+      "description": "黑暗的咒语，在18秒内造成总计762点暗影伤害。",
+      "talentName": null
+     }
+    ]
+   },
+   {
+    "id": "78-586",
+    "line": 78,
+    "name": "渐隐术",
+    "icon": "spell_magic_lesserinvisibilty",
+    "kind": "trainer",
+    "school": "shadow",
+    "tags": [
+     "instant",
+     "shadow"
+    ],
+    "learnLevel": 8,
+    "talentLevel": null,
+    "levels": [
+     8,
+     20,
+     30,
+     40,
+     50,
+     60
+    ],
+    "talent": null,
+    "relatedTalents": [
+     {
+      "id": 105842,
+      "name": "精神敏锐",
+      "tree": 0,
+      "row": 2,
+      "tierReq": 10,
+      "granted": false,
+      "labels": [
+       "瞬发法术"
+      ]
+     }
+    ],
+    "ranks": [
+     {
+      "level": 8,
+      "rank": 1,
+      "spellId": 586,
+      "acq": "0",
+      "description": "渐渐消失，使敌人不再攻击你，持续10秒。",
+      "talentName": null
+     },
+     {
+      "level": 20,
+      "rank": 2,
+      "spellId": 9578,
+      "acq": "0",
+      "description": "渐渐消失，使敌人不再攻击你，持续10秒。比渐隐术（等级 1）的效果更好。",
+      "talentName": null
+     },
+     {
+      "level": 30,
+      "rank": 3,
+      "spellId": 9579,
+      "acq": "0",
+      "description": "渐渐消失，使敌人不再攻击你，持续10秒。比渐隐术（等级 2）的效果更好。",
+      "talentName": null
+     },
+     {
+      "level": 40,
+      "rank": 4,
+      "spellId": 9592,
+      "acq": "0",
+      "description": "渐渐消失，使敌人不再攻击你，持续10秒。比渐隐术（等级 3）的效果更好。",
+      "talentName": null
+     },
+     {
+      "level": 50,
+      "rank": 5,
+      "spellId": 10941,
+      "acq": "0",
+      "description": "渐渐消失，使敌人不再攻击你，持续10秒。比渐隐术（等级 4）的效果更好。",
+      "talentName": null
+     },
+     {
+      "level": 60,
+      "rank": 6,
+      "spellId": 10942,
+      "acq": "0",
+      "description": "渐渐消失，使敌人不再攻击你，持续10秒。比渐隐术（等级 5）的效果更好。",
+      "talentName": null
+     }
+    ]
+   },
+   {
+    "id": "78-8092",
+    "line": 78,
+    "name": "心灵震爆",
+    "icon": "spell_shadow_unholyfrenzy",
+    "kind": "trainer",
+    "school": "shadow",
+    "tags": [
+     "damage",
+     "shadow"
+    ],
+    "learnLevel": 10,
+    "talentLevel": null,
+    "levels": [
+     10,
+     16,
+     22,
+     28,
+     34,
+     40,
+     46,
+     52,
+     58
+    ],
+    "talent": null,
+    "relatedTalents": [
+     {
+      "id": 105853,
+      "name": "精神指引",
+      "tree": 1,
+      "row": 4,
+      "tierReq": 20,
+      "granted": false,
+      "labels": [
+       "伤害法术"
+      ]
+     },
+     {
+      "id": 105832,
+      "name": "昏阙",
+      "tree": 2,
+      "row": 0,
+      "tierReq": 0,
+      "granted": false,
+      "labels": [
+       "暗影伤害"
+      ]
+     },
+     {
+      "id": 110851,
+      "name": "暗影集中",
+      "tree": 2,
+      "row": 0,
+      "tierReq": 0,
+      "granted": false,
+      "labels": [
+       "全部暗影法术"
+      ]
+     },
+     {
+      "id": 105831,
+      "name": "强化心灵震爆",
+      "tree": 2,
+      "row": 1,
+      "tierReq": 5,
+      "granted": false,
+      "labels": [
+       "描述提及"
+      ]
+     },
+     {
+      "id": 105829,
+      "name": "暗影延伸",
+      "tree": 2,
+      "row": 1,
+      "tierReq": 5,
+      "granted": false,
+      "labels": [
+       "暗影伤害"
+      ]
+     },
+     {
+      "id": 105821,
+      "name": "暗影之波",
+      "tree": 2,
+      "row": 3,
+      "tierReq": 15,
+      "granted": false,
+      "labels": [
+       "暗影伤害"
+      ]
+     },
+     {
+      "id": 105823,
+      "name": "黑暗启发",
+      "tree": 2,
+      "row": 3,
+      "tierReq": 15,
+      "granted": false,
+      "labels": [
+       "描述提及"
+      ]
+     },
+     {
+      "id": 105818,
+      "name": "黑暗",
+      "tree": 2,
+      "row": 5,
+      "tierReq": 25,
+      "granted": false,
+      "labels": [
+       "暗影伤害"
+      ]
+     },
+     {
+      "id": 105817,
+      "name": "暗影形态",
+      "tree": 2,
+      "row": 6,
+      "tierReq": 30,
+      "granted": false,
+      "labels": [
+       "全部暗影法术"
+      ]
+     }
+    ],
+    "ranks": [
+     {
+      "level": 10,
+      "rank": 1,
+      "spellId": 8092,
+      "acq": "0",
+      "description": "用暗影魔法冲击敌人，对其造成39点暗影伤害，同时产生很高的威胁值。",
+      "talentName": null
+     },
+     {
+      "level": 16,
+      "rank": 2,
+      "spellId": 8102,
+      "acq": "0",
+      "description": "用暗影魔法冲击敌人，对其造成68点暗影伤害，同时产生很高的威胁值。",
+      "talentName": null
+     },
+     {
+      "level": 22,
+      "rank": 3,
+      "spellId": 8103,
+      "acq": "0",
+      "description": "用暗影魔法冲击敌人，对其造成101点暗影伤害，同时产生很高的威胁值。",
+      "talentName": null
+     },
+     {
+      "level": 28,
+      "rank": 4,
+      "spellId": 8104,
+      "acq": "0",
+      "description": "用暗影魔法冲击敌人，对其造成151点暗影伤害，同时产生很高的威胁值。",
+      "talentName": null
+     },
+     {
+      "level": 34,
+      "rank": 5,
+      "spellId": 8105,
+      "acq": "0",
+      "description": "用暗影魔法冲击敌人，对其造成196点暗影伤害，同时产生很高的威胁值。",
+      "talentName": null
+     },
+     {
+      "level": 40,
+      "rank": 6,
+      "spellId": 8106,
+      "acq": "0",
+      "description": "用暗影魔法冲击敌人，对其造成258点暗影伤害，同时产生很高的威胁值。",
+      "talentName": null
+     },
+     {
+      "level": 46,
+      "rank": 7,
+      "spellId": 10945,
+      "acq": "0",
+      "description": "用暗影魔法冲击敌人，对其造成324点暗影伤害，同时产生很高的威胁值。",
+      "talentName": null
+     },
+     {
+      "level": 52,
+      "rank": 8,
+      "spellId": 10946,
+      "acq": "0",
+      "description": "用暗影魔法冲击敌人，对其造成405点暗影伤害，同时产生很高的威胁值。",
+      "talentName": null
+     },
+     {
+      "level": 58,
+      "rank": 9,
+      "spellId": 10947,
+      "acq": "0",
+      "description": "用暗影魔法冲击敌人，对其造成485点暗影伤害，同时产生很高的威胁值。",
+      "talentName": null
+     }
+    ]
+   },
+   {
+    "id": "78-8122",
+    "line": 78,
+    "name": "心灵尖啸",
+    "icon": "spell_shadow_psychicscream",
+    "kind": "trainer",
+    "school": "shadow",
+    "tags": [
+     "instant",
+     "shadow"
+    ],
+    "learnLevel": 14,
+    "talentLevel": null,
+    "levels": [
+     14,
+     28,
+     42,
+     56
+    ],
+    "talent": null,
+    "relatedTalents": [
+     {
+      "id": 105842,
+      "name": "精神敏锐",
+      "tree": 0,
+      "row": 2,
+      "tierReq": 10,
+      "granted": false,
+      "labels": [
+       "瞬发法术"
+      ]
+     },
+     {
+      "id": 105828,
+      "name": "强化心灵尖啸",
+      "tree": 2,
+      "row": 2,
+      "tierReq": 10,
+      "granted": false,
+      "labels": [
+       "描述提及"
+      ]
+     }
+    ],
+    "ranks": [
+     {
+      "level": 14,
+      "rank": 1,
+      "spellId": 8122,
+      "acq": "0",
+      "description": "施法者发出心灵尖啸，使附近半径码范围内的多个敌人逃跑，持续8秒。逃跑中的目标受到伤害则可能中断此效果。",
+      "talentName": null
+     },
+     {
+      "level": 28,
+      "rank": 2,
+      "spellId": 8124,
+      "acq": "0",
+      "description": "施法者发出心灵尖啸，使附近半径码范围内的多个敌人逃跑，持续8秒。逃跑中的目标受到伤害则可能中断此效果。",
+      "talentName": null
+     },
+     {
+      "level": 42,
+      "rank": 3,
+      "spellId": 10888,
+      "acq": "0",
+      "description": "施法者发出心灵尖啸，使附近半径码范围内的多个敌人逃跑，持续8秒。逃跑中的目标受到伤害则可能中断此效果。",
+      "talentName": null
+     },
+     {
+      "level": 56,
+      "rank": 4,
+      "spellId": 10890,
+      "acq": "0",
+      "description": "施法者发出心灵尖啸，使附近半径码范围内的多个敌人逃跑，持续8秒。逃跑中的目标受到伤害则可能中断此效果。",
+      "talentName": null
+     }
+    ]
+   },
+   {
+    "id": "78-2944",
+    "line": 78,
+    "name": "噬灵瘟疫",
+    "icon": "spell_shadow_devouringplague",
+    "kind": "trainer",
+    "school": "shadow",
+    "tags": [
+     "damage",
+     "instant",
+     "shadow"
+    ],
+    "learnLevel": 20,
+    "talentLevel": null,
+    "levels": [
+     20,
+     28,
+     36,
+     44,
+     52,
+     60
+    ],
+    "talent": null,
+    "relatedTalents": [
+     {
+      "id": 105849,
+      "name": "双生戒律",
+      "tree": 0,
+      "row": 0,
+      "tierReq": 0,
+      "granted": false,
+      "labels": [
+       "瞬发法术"
+      ]
+     },
+     {
+      "id": 105842,
+      "name": "精神敏锐",
+      "tree": 0,
+      "row": 2,
+      "tierReq": 10,
+      "granted": false,
+      "labels": [
+       "瞬发法术"
+      ]
+     },
+     {
+      "id": 105853,
+      "name": "精神指引",
+      "tree": 1,
+      "row": 4,
+      "tierReq": 20,
+      "granted": false,
+      "labels": [
+       "伤害法术"
+      ]
+     },
+     {
+      "id": 105832,
+      "name": "昏阙",
+      "tree": 2,
+      "row": 0,
+      "tierReq": 0,
+      "granted": false,
+      "labels": [
+       "暗影伤害"
+      ]
+     },
+     {
+      "id": 110851,
+      "name": "暗影集中",
+      "tree": 2,
+      "row": 0,
+      "tierReq": 0,
+      "granted": false,
+      "labels": [
+       "全部暗影法术"
+      ]
+     },
+     {
+      "id": 105829,
+      "name": "暗影延伸",
+      "tree": 2,
+      "row": 1,
+      "tierReq": 5,
+      "granted": false,
+      "labels": [
+       "暗影伤害"
+      ]
+     },
+     {
+      "id": 105821,
+      "name": "暗影之波",
+      "tree": 2,
+      "row": 3,
+      "tierReq": 15,
+      "granted": false,
+      "labels": [
+       "暗影伤害"
+      ]
+     },
+     {
+      "id": 105819,
+      "name": "噬灵传染",
+      "tree": 2,
+      "row": 4,
+      "tierReq": 20,
+      "granted": false,
+      "labels": [
+       "描述提及"
+      ]
+     },
+     {
+      "id": 105818,
+      "name": "黑暗",
+      "tree": 2,
+      "row": 5,
+      "tierReq": 25,
+      "granted": false,
+      "labels": [
+       "暗影伤害"
+      ]
+     },
+     {
+      "id": 105817,
+      "name": "暗影形态",
+      "tree": 2,
+      "row": 6,
+      "tierReq": 30,
+      "granted": false,
+      "labels": [
+       "全部暗影法术"
+      ]
+     }
+    ],
+    "ranks": [
+     {
+      "level": 20,
+      "rank": 1,
+      "spellId": 2944,
+      "acq": "0",
+      "description": "使目标患上疾病，在24秒内造成总计128点暗影伤害，并为施法者恢复等量的生命值。",
+      "talentName": null
+     },
+     {
+      "level": 28,
+      "rank": 2,
+      "spellId": 19276,
+      "acq": "0",
+      "description": "使目标患上疾病，在24秒内造成总计232点暗影伤害，并为施法者恢复等量的生命值。",
+      "talentName": null
+     },
+     {
+      "level": 36,
+      "rank": 3,
+      "spellId": 19277,
+      "acq": "0",
+      "description": "使目标患上疾病，在24秒内造成总计344点暗影伤害，并为施法者恢复等量的生命值。",
+      "talentName": null
+     },
+     {
+      "level": 44,
+      "rank": 4,
+      "spellId": 19278,
+      "acq": "0",
+      "description": "使目标患上疾病，在24秒内造成总计488点暗影伤害，并为施法者恢复等量的生命值。",
+      "talentName": null
+     },
+     {
+      "level": 52,
+      "rank": 5,
+      "spellId": 19279,
+      "acq": "0",
+      "description": "使目标患上疾病，在24秒内造成总计656点暗影伤害，并为施法者恢复等量的生命值。",
+      "talentName": null
+     },
+     {
+      "level": 60,
+      "rank": 6,
+      "spellId": 19280,
+      "acq": "0",
+      "description": "使目标患上疾病，在24秒内造成总计848点暗影伤害，并为施法者恢复等量的生命值。",
+      "talentName": null
+     }
+    ]
+   },
+   {
+    "id": "78-453",
+    "line": 78,
+    "name": "安抚心灵",
+    "icon": "spell_holy_mindsooth",
+    "kind": "trainer",
+    "school": "shadow",
+    "tags": [
+     "instant",
+     "shadow"
+    ],
+    "learnLevel": 20,
+    "talentLevel": null,
+    "levels": [
+     20,
+     36,
+     52
+    ],
+    "talent": null,
+    "relatedTalents": [
+     {
+      "id": 105842,
+      "name": "精神敏锐",
+      "tree": 0,
+      "row": 2,
+      "tierReq": 10,
+      "granted": false,
+      "labels": [
+       "瞬发法术"
+      ]
+     }
+    ],
+    "ranks": [
+     {
+      "level": 20,
+      "rank": 1,
+      "spellId": 453,
+      "acq": "0",
+      "description": "安抚目标，使它的警戒范围减少10码。只对60级及以下等级的人型目标有效。持续15秒。",
+      "talentName": null
+     },
+     {
+      "level": 36,
+      "rank": 2,
+      "spellId": 8192,
+      "acq": "0",
+      "description": "安抚目标，使它的警戒范围减少10码。只对60级及以下等级的人型目标有效。持续15秒。",
+      "talentName": null
+     },
+     {
+      "level": 52,
+      "rank": 3,
+      "spellId": 10953,
+      "acq": "0",
+      "description": "安抚目标，使它的警戒范围减少10码。只对60级及以下等级的人型目标有效。持续15秒。",
+      "talentName": null
+     }
+    ]
+   },
+   {
+    "id": "78-15407",
+    "line": 78,
+    "name": "精神鞭笞",
+    "icon": "spell_shadow_siphonmana",
+    "kind": "talent",
+    "school": "shadow",
+    "tags": [
+     "damage",
+     "shadow"
+    ],
+    "learnLevel": 20,
+    "talentLevel": 20,
+    "levels": [
+     20,
+     28,
+     36,
+     44,
+     52,
+     60
+    ],
+    "talent": {
+     "id": 105826,
+     "name": "精神鞭笞",
+     "tree": 2,
+     "row": 2,
+     "tierReq": 10
+    },
+    "relatedTalents": [
+     {
+      "id": 105853,
+      "name": "精神指引",
+      "tree": 1,
+      "row": 4,
+      "tierReq": 20,
+      "granted": false,
+      "labels": [
+       "伤害法术"
+      ]
+     },
+     {
+      "id": 105832,
+      "name": "昏阙",
+      "tree": 2,
+      "row": 0,
+      "tierReq": 0,
+      "granted": false,
+      "labels": [
+       "暗影伤害"
+      ]
+     },
+     {
+      "id": 110851,
+      "name": "暗影集中",
+      "tree": 2,
+      "row": 0,
+      "tierReq": 0,
+      "granted": false,
+      "labels": [
+       "全部暗影法术"
+      ]
+     },
+     {
+      "id": 105829,
+      "name": "暗影延伸",
+      "tree": 2,
+      "row": 1,
+      "tierReq": 5,
+      "granted": false,
+      "labels": [
+       "暗影伤害"
+      ]
+     },
+     {
+      "id": 105825,
+      "name": "强化精神鞭笞",
+      "tree": 2,
+      "row": 2,
+      "tierReq": 10,
+      "granted": false,
+      "labels": [
+       "描述提及"
+      ]
+     },
+     {
+      "id": 105826,
+      "name": "精神鞭笞",
+      "tree": 2,
+      "row": 2,
+      "tierReq": 10,
+      "granted": true,
+      "labels": [
+       "提供"
+      ]
+     },
+     {
+      "id": 105821,
+      "name": "暗影之波",
+      "tree": 2,
+      "row": 3,
+      "tierReq": 15,
+      "granted": false,
+      "labels": [
+       "暗影伤害"
+      ]
+     },
+     {
+      "id": 105823,
+      "name": "黑暗启发",
+      "tree": 2,
+      "row": 3,
+      "tierReq": 15,
+      "granted": false,
+      "labels": [
+       "描述提及"
+      ]
+     },
+     {
+      "id": 105818,
+      "name": "黑暗",
+      "tree": 2,
+      "row": 5,
+      "tierReq": 25,
+      "granted": false,
+      "labels": [
+       "暗影伤害"
+      ]
+     },
+     {
+      "id": 105817,
+      "name": "暗影形态",
+      "tree": 2,
+      "row": 6,
+      "tierReq": 30,
+      "granted": false,
+      "labels": [
+       "全部暗影法术"
+      ]
+     }
+    ],
+    "ranks": [
+     {
+      "level": 20,
+      "rank": 1,
+      "spellId": 15407,
+      "acq": "0",
+      "description": "以暗影能量冲击目标的心灵，在3秒内造成63点暗影伤害，并使其移动速度降低50%。",
+      "talentName": "精神鞭笞"
+     },
+     {
+      "level": 28,
+      "rank": 2,
+      "spellId": 17311,
+      "acq": "0",
+      "description": "以暗影能量冲击目标的心灵，在3秒内造成102点暗影伤害，并使其移动速度降低50%。",
+      "talentName": null
+     },
+     {
+      "level": 36,
+      "rank": 3,
+      "spellId": 17312,
+      "acq": "0",
+      "description": "以暗影能量冲击目标的心灵，在3秒内造成153点暗影伤害，并使其移动速度降低50%。",
+      "talentName": null
+     },
+     {
+      "level": 44,
+      "rank": 4,
+      "spellId": 17313,
+      "acq": "0",
+      "description": "以暗影能量冲击目标的心灵，在3秒内造成225点暗影伤害，并使其移动速度降低50%。",
+      "talentName": null
+     },
+     {
+      "level": 52,
+      "rank": 5,
+      "spellId": 17314,
+      "acq": "0",
+      "description": "以暗影能量冲击目标的心灵，在3秒内造成294点暗影伤害，并使其移动速度降低50%。",
+      "talentName": null
+     },
+     {
+      "level": 60,
+      "rank": 6,
+      "spellId": 18807,
+      "acq": "0",
+      "description": "以暗影能量冲击目标的心灵，在3秒内造成390点暗影伤害，并使其移动速度降低50%。",
+      "talentName": null
+     }
+    ]
+   },
+   {
+    "id": "78-2096",
+    "line": 78,
+    "name": "心灵视界",
+    "icon": "spell_holy_mindvision",
+    "kind": "trainer",
+    "school": "shadow",
+    "tags": [
+     "shadow"
+    ],
+    "learnLevel": 22,
+    "talentLevel": null,
+    "levels": [
+     22,
+     44
+    ],
+    "talent": null,
+    "relatedTalents": [],
+    "ranks": [
+     {
+      "level": 22,
+      "rank": 1,
+      "spellId": 2096,
+      "acq": "0",
+      "description": "使施法者通过目标的眼睛观察世界，持续60秒。",
+      "talentName": null
+     },
+     {
+      "level": 44,
+      "rank": 2,
+      "spellId": 10909,
+      "acq": "0",
+      "description": "使施法者通过目标的眼睛观察世界，持续60秒。如果该目标身处另一个副本区域或另一块大陆则无法施展。",
+      "talentName": null
+     }
+    ]
+   },
+   {
+    "id": "78-15286",
+    "line": 78,
+    "name": "吸血鬼的拥抱",
+    "icon": "spell_shadow_unsummonbuilding",
+    "kind": "talent",
+    "school": "shadow",
+    "tags": [
+     "instant",
+     "shadow"
+    ],
+    "learnLevel": 30,
+    "talentLevel": 25,
+    "levels": [
+     30
+    ],
+    "talent": {
+     "id": 105820,
+     "name": "吸血鬼的拥抱",
+     "tree": 2,
+     "row": 3,
+     "tierReq": 15
+    },
+    "relatedTalents": [
+     {
+      "id": 105842,
+      "name": "精神敏锐",
+      "tree": 0,
+      "row": 2,
+      "tierReq": 10,
+      "granted": false,
+      "labels": [
+       "瞬发法术"
+      ]
+     },
+     {
+      "id": 105833,
+      "name": "精神分流",
+      "tree": 2,
+      "row": 0,
+      "tierReq": 0,
+      "granted": false,
+      "labels": [
+       "描述提及"
+      ]
+     },
+     {
+      "id": 105820,
+      "name": "吸血鬼的拥抱",
+      "tree": 2,
+      "row": 3,
+      "tierReq": 15,
+      "granted": true,
+      "labels": [
+       "提供"
+      ]
+     }
+    ],
+    "ranks": [
+     {
+      "level": 30,
+      "rank": 1,
+      "spellId": 15286,
+      "acq": "0",
+      "description": "暗影能量笼罩你的目标，使所有小队成员获得治疗，治疗量相当于你造成的暗影法术伤害的10%。效果持续30秒。此效果对你自身的治疗量提高100%。",
+      "talentName": "吸血鬼的拥抱"
+     }
+    ]
+   },
+   {
+    "id": "78-15487",
+    "line": 78,
+    "name": "沉默",
+    "icon": "spell_shadow_impphaseshift",
+    "kind": "talent",
+    "school": "shadow",
+    "tags": [
+     "instant",
+     "shadow"
+    ],
+    "learnLevel": 30,
+    "talentLevel": 30,
+    "levels": [
+     30
+    ],
+    "talent": {
+     "id": 105824,
+     "name": "沉默",
+     "tree": 2,
+     "row": 4,
+     "tierReq": 20
+    },
+    "relatedTalents": [
+     {
+      "id": 105842,
+      "name": "精神敏锐",
+      "tree": 0,
+      "row": 2,
+      "tierReq": 10,
+      "granted": false,
+      "labels": [
+       "瞬发法术"
+      ]
+     },
+     {
+      "id": 105824,
+      "name": "沉默",
+      "tree": 2,
+      "row": 4,
+      "tierReq": 20,
+      "granted": true,
+      "labels": [
+       "提供"
+      ]
+     }
+    ],
+    "ranks": [
+     {
+      "level": 30,
+      "rank": 1,
+      "spellId": 15487,
+      "acq": "0",
+      "description": "使目标沉默，在5秒内无法施法，并打断其施法，持续3秒。",
+      "talentName": "沉默"
+     }
+    ]
+   },
+   {
+    "id": "78-605",
+    "line": 78,
+    "name": "精神控制",
+    "icon": "spell_shadow_shadowworddominate",
+    "kind": "trainer",
+    "school": "shadow",
+    "tags": [
+     "shadow"
+    ],
+    "learnLevel": 30,
+    "talentLevel": null,
+    "levels": [
+     30,
+     44,
+     58
+    ],
+    "talent": null,
+    "relatedTalents": [],
+    "ranks": [
+     {
+      "level": 30,
+      "rank": 1,
+      "spellId": 605,
+      "acq": "0",
+      "description": "控制一个最高等级为32的人型目标，但是使其攻击间隔延长25%。最多持续60秒。",
+      "talentName": null
+     },
+     {
+      "level": 44,
+      "rank": 2,
+      "spellId": 10911,
+      "acq": "0",
+      "description": "控制一个最高等级为47的人型目标，但是使其攻击间隔延长25%。最多持续60秒。",
+      "talentName": null
+     },
+     {
+      "level": 58,
+      "rank": 3,
+      "spellId": 10912,
+      "acq": "0",
+      "description": "控制一个最高等级为62的人型目标，但是使其攻击间隔延长25%。最多持续60秒。",
+      "talentName": null
+     }
+    ]
+   },
+   {
+    "id": "78-976",
+    "line": 78,
+    "name": "防护暗影",
+    "icon": "spell_shadow_antishadow",
+    "kind": "trainer",
+    "school": "shadow",
+    "tags": [
+     "instant",
+     "shadow"
+    ],
+    "learnLevel": 30,
+    "talentLevel": null,
+    "levels": [
+     30,
+     42,
+     56
+    ],
+    "talent": null,
+    "relatedTalents": [
+     {
+      "id": 105842,
+      "name": "精神敏锐",
+      "tree": 0,
+      "row": 2,
+      "tierReq": 10,
+      "granted": false,
+      "labels": [
+       "瞬发法术"
+      ]
+     }
+    ],
+    "ranks": [
+     {
+      "level": 30,
+      "rank": 1,
+      "spellId": 976,
+      "acq": "0",
+      "description": "使目标对暗影法术的抗性提高30点，持续600秒。",
+      "talentName": null
+     },
+     {
+      "level": 42,
+      "rank": 2,
+      "spellId": 10957,
+      "acq": "0",
+      "description": "使目标对暗影法术的抗性提高45点，持续600秒。",
+      "talentName": null
+     },
+     {
+      "level": 56,
+      "rank": 3,
+      "spellId": 10958,
+      "acq": "0",
+      "description": "使目标对暗影法术的抗性提高60点，持续600秒。",
+      "talentName": null
+     }
+    ]
+   },
+   {
+    "id": "78-1309595",
+    "line": 78,
+    "name": "暗言术：灭",
+    "icon": "spell_shadow_demonicfortitude",
+    "kind": "trainer",
+    "school": "shadow",
+    "tags": [
+     "damage",
+     "instant",
+     "shadow"
+    ],
+    "learnLevel": 32,
+    "talentLevel": null,
+    "levels": [
+     32,
+     40,
+     48,
+     56
+    ],
+    "talent": null,
+    "relatedTalents": [
+     {
+      "id": 105849,
+      "name": "双生戒律",
+      "tree": 0,
+      "row": 0,
+      "tierReq": 0,
+      "granted": false,
+      "labels": [
+       "瞬发法术"
+      ]
+     },
+     {
+      "id": 105842,
+      "name": "精神敏锐",
+      "tree": 0,
+      "row": 2,
+      "tierReq": 10,
+      "granted": false,
+      "labels": [
+       "瞬发法术"
+      ]
+     },
+     {
+      "id": 105853,
+      "name": "精神指引",
+      "tree": 1,
+      "row": 4,
+      "tierReq": 20,
+      "granted": false,
+      "labels": [
+       "伤害法术"
+      ]
+     },
+     {
+      "id": 105832,
+      "name": "昏阙",
+      "tree": 2,
+      "row": 0,
+      "tierReq": 0,
+      "granted": false,
+      "labels": [
+       "暗影伤害"
+      ]
+     },
+     {
+      "id": 110851,
+      "name": "暗影集中",
+      "tree": 2,
+      "row": 0,
+      "tierReq": 0,
+      "granted": false,
+      "labels": [
+       "全部暗影法术"
+      ]
+     },
+     {
+      "id": 105829,
+      "name": "暗影延伸",
+      "tree": 2,
+      "row": 1,
+      "tierReq": 5,
+      "granted": false,
+      "labels": [
+       "暗影伤害"
+      ]
+     },
+     {
+      "id": 105821,
+      "name": "暗影之波",
+      "tree": 2,
+      "row": 3,
+      "tierReq": 15,
+      "granted": false,
+      "labels": [
+       "暗影伤害"
+      ]
+     },
+     {
+      "id": 110854,
+      "name": "提早离世",
+      "tree": 2,
+      "row": 5,
+      "tierReq": 25,
+      "granted": false,
+      "labels": [
+       "描述提及"
+      ]
+     },
+     {
+      "id": 105818,
+      "name": "黑暗",
+      "tree": 2,
+      "row": 5,
+      "tierReq": 25,
+      "granted": false,
+      "labels": [
+       "暗影伤害"
+      ]
+     },
+     {
+      "id": 105817,
+      "name": "暗影形态",
+      "tree": 2,
+      "row": 6,
+      "tierReq": 30,
+      "granted": false,
+      "labels": [
+       "全部暗影法术"
+      ]
+     }
+    ],
+    "ranks": [
+     {
+      "level": 32,
+      "rank": 1,
+      "spellId": 1309595,
+      "acq": "0",
+      "description": "黑暗束缚的咒语，对目标造成295点暗影伤害。如果你的目标没有被暗言术：灭杀死，你将承受相当于你最大生命值30%的伤害反噬。",
+      "talentName": null
+     },
+     {
+      "level": 40,
+      "rank": 2,
+      "spellId": 1309633,
+      "acq": "0",
+      "description": "黑暗束缚的咒语，对目标造成370点暗影伤害。如果你的目标没有被暗言术：灭杀死，你将承受相当于你最大生命值30%的伤害反噬。",
+      "talentName": null
+     },
+     {
+      "level": 48,
+      "rank": 3,
+      "spellId": 1309635,
+      "acq": "0",
+      "description": "黑暗束缚的咒语，对目标造成403点暗影伤害。如果你的目标没有被暗言术：灭杀死，你将承受相当于你最大生命值30%的伤害反噬。",
+      "talentName": null
+     },
+     {
+      "level": 56,
+      "rank": 4,
+      "spellId": 1309636,
+      "acq": "0",
+      "description": "黑暗束缚的咒语，对目标造成448点暗影伤害。如果你的目标没有被暗言术：灭杀死，你将承受相当于你最大生命值30%的伤害反噬。",
+      "talentName": null
+     }
+    ]
+   },
+   {
+    "id": "78-15473",
+    "line": 78,
+    "name": "暗影形态",
+    "icon": "spell_shadow_shadowform",
+    "kind": "talent",
+    "school": "shadow",
+    "tags": [
+     "instant",
+     "shadow"
+    ],
+    "learnLevel": 40,
+    "talentLevel": 40,
+    "levels": [
+     40
+    ],
+    "talent": {
+     "id": 105817,
+     "name": "暗影形态",
+     "tree": 2,
+     "row": 6,
+     "tierReq": 30
+    },
+    "relatedTalents": [
+     {
+      "id": 105842,
+      "name": "精神敏锐",
+      "tree": 0,
+      "row": 2,
+      "tierReq": 10,
+      "granted": false,
+      "labels": [
+       "瞬发法术"
+      ]
+     },
+     {
+      "id": 105817,
+      "name": "暗影形态",
+      "tree": 2,
+      "row": 6,
+      "tierReq": 30,
+      "granted": true,
+      "labels": [
+       "提供",
+       "描述提及"
+      ]
+     }
+    ],
+    "ranks": [
+     {
+      "level": 40,
+      "rank": 1,
+      "spellId": 15473,
+      "acq": "0",
+      "description": "进入暗影形态，使你的暗影伤害提高10%，所有暗影法术消耗的法力值降低50%，暗影法术的爆击伤害加成提高100%，你受到的物理伤害降低15%。但是在此形态下，你无法施放治疗法术。",
+      "talentName": "暗影形态"
+     }
+    ]
+   },
+   {
+    "id": "78-27683",
+    "line": 78,
+    "name": "暗影防护祷言",
+    "icon": "spell_holy_prayerofshadowprotection",
+    "kind": "trainer",
+    "school": "holy",
+    "tags": [
+     "holy",
+     "instant"
+    ],
+    "learnLevel": 56,
+    "talentLevel": null,
+    "levels": [
+     56
+    ],
+    "talent": null,
+    "relatedTalents": [
+     {
+      "id": 105842,
+      "name": "精神敏锐",
+      "tree": 0,
+      "row": 2,
+      "tierReq": 10,
+      "granted": false,
+      "labels": [
+       "瞬发法术"
+      ]
+     }
+    ],
+    "ranks": [
+     {
+      "level": 56,
+      "rank": 1,
+      "spellId": 27683,
+      "acq": "0",
+      "description": "力量注入所有队伍和团队成员，使其暗影抗性提高60点，持续1200秒。",
+      "talentName": null
+     }
+    ]
+   },
+   {
+    "id": "613-1243",
+    "line": 613,
+    "name": "真言术：韧",
+    "icon": "spell_holy_wordfortitude",
+    "kind": "trainer",
+    "school": "holy",
+    "tags": [
+     "holy",
+     "instant"
+    ],
+    "learnLevel": 1,
+    "talentLevel": null,
+    "levels": [
+     1,
+     12,
+     24,
+     36,
+     48,
+     60
+    ],
+    "talent": null,
+    "relatedTalents": [
+     {
+      "id": 105842,
+      "name": "精神敏锐",
+      "tree": 0,
+      "row": 2,
+      "tierReq": 10,
+      "granted": false,
+      "labels": [
+       "瞬发法术"
+      ]
+     }
+    ],
+    "ranks": [
+     {
+      "level": 1,
+      "rank": 1,
+      "spellId": 1243,
+      "acq": "0",
+      "description": "圣洁的能量充满目标全身，令其耐力提高4点，持续3600秒。",
+      "talentName": null
+     },
+     {
+      "level": 12,
+      "rank": 2,
+      "spellId": 1244,
+      "acq": "0",
+      "description": "圣洁的能量充满目标全身，令其耐力提高10点，持续3600秒。",
+      "talentName": null
+     },
+     {
+      "level": 24,
+      "rank": 3,
+      "spellId": 1245,
+      "acq": "0",
+      "description": "圣洁的能量充满目标全身，令其耐力提高26点，持续3600秒。",
+      "talentName": null
+     },
+     {
+      "level": 36,
+      "rank": 4,
+      "spellId": 2791,
+      "acq": "0",
+      "description": "圣洁的能量充满目标全身，令其耐力提高42点，持续3600秒。",
+      "talentName": null
+     },
+     {
+      "level": 48,
+      "rank": 5,
+      "spellId": 10937,
+      "acq": "0",
+      "description": "圣洁的能量充满目标全身，令其耐力提高56点，持续3600秒。",
+      "talentName": null
+     },
+     {
+      "level": 60,
+      "rank": 6,
+      "spellId": 10938,
+      "acq": "0",
+      "description": "圣洁的能量充满目标全身，令其耐力提高70点，持续3600秒。",
+      "talentName": null
+     }
+    ]
+   },
+   {
+    "id": "613-17",
+    "line": 613,
+    "name": "真言术：盾",
+    "icon": "spell_holy_powerwordshield",
+    "kind": "trainer",
+    "school": "holy",
+    "tags": [
+     "absorb",
+     "holy",
+     "instant"
+    ],
+    "learnLevel": 6,
+    "talentLevel": null,
+    "levels": [
+     6,
+     12,
+     18,
+     24,
+     30,
+     36,
+     42,
+     48,
+     54,
+     60
+    ],
+    "talent": null,
+    "relatedTalents": [
+     {
+      "id": 105846,
+      "name": "强化真言术：盾",
+      "tree": 0,
+      "row": 2,
+      "tierReq": 10,
+      "granted": false,
+      "labels": [
+       "描述提及"
+      ]
+     },
+     {
+      "id": 105842,
+      "name": "精神敏锐",
+      "tree": 0,
+      "row": 2,
+      "tierReq": 10,
+      "granted": false,
+      "labels": [
+       "瞬发法术"
+      ]
+     },
+     {
+      "id": 105839,
+      "name": "灵魂守护",
+      "tree": 0,
+      "row": 3,
+      "tierReq": 15,
+      "granted": false,
+      "labels": [
+       "描述提及"
+      ]
+     }
+    ],
+    "ranks": [
+     {
+      "level": 6,
+      "rank": 1,
+      "spellId": 17,
+      "acq": "0",
+      "description": "汲取一名队伍成员的灵魂力量，为其施加护盾，吸收点伤害。持续30秒。护盾存在期间，其施法不会因受到伤害而被打断。受到护盾保护后，该目标在15秒内无法再次受到护盾保护。",
+      "talentName": null
+     },
+     {
+      "level": 12,
+      "rank": 2,
+      "spellId": 592,
+      "acq": "0",
+      "description": "汲取一名队伍成员的灵魂力量，为其施加护盾，吸收86点伤害。持续30秒。护盾存在期间，其施法不会因受到伤害而被打断。受到护盾保护后，该目标在15秒内无法再次受到护盾保护。",
+      "talentName": null
+     },
+     {
+      "level": 18,
+      "rank": 3,
+      "spellId": 600,
+      "acq": "0",
+      "description": "汲取一名队伍成员的灵魂力量，为其施加护盾，吸收154点伤害。持续30秒。护盾存在期间，其施法不会因受到伤害而被打断。受到护盾保护后，该目标在15秒内无法再次受到护盾保护。",
+      "talentName": null
+     },
+     {
+      "level": 24,
+      "rank": 4,
+      "spellId": 3747,
+      "acq": "0",
+      "description": "汲取一名队伍成员的灵魂力量，为其施加护盾，吸收226点伤害。持续30秒。护盾存在期间，其施法不会因受到伤害而被打断。受到护盾保护后，该目标在15秒内无法再次受到护盾保护。",
+      "talentName": null
+     },
+     {
+      "level": 30,
+      "rank": 5,
+      "spellId": 6065,
+      "acq": "0",
+      "description": "汲取一名队伍成员的灵魂力量，为其施加护盾，吸收291点伤害。持续30秒。护盾存在期间，其施法不会因受到伤害而被打断。受到护盾保护后，该目标在15秒内无法再次受到护盾保护。",
+      "talentName": null
+     },
+     {
+      "level": 36,
+      "rank": 6,
+      "spellId": 6066,
+      "acq": "0",
+      "description": "汲取一名队伍成员的灵魂力量，为其施加护盾，吸收368点伤害。持续30秒。护盾存在期间，其施法不会因受到伤害而被打断。受到护盾保护后，该目标在15秒内无法再次受到护盾保护。",
+      "talentName": null
+     },
+     {
+      "level": 42,
+      "rank": 7,
+      "spellId": 10898,
+      "acq": "0",
+      "description": "汲取一名队伍成员的灵魂力量，为其施加护盾，吸收470点伤害。持续30秒。护盾存在期间，其施法不会因受到伤害而被打断。受到护盾保护后，该目标在15秒内无法再次受到护盾保护。",
+      "talentName": null
+     },
+     {
+      "level": 48,
+      "rank": 8,
+      "spellId": 10899,
+      "acq": "0",
+      "description": "汲取一名队伍成员的灵魂力量，为其施加护盾，吸收591点伤害。持续30秒。护盾存在期间，其施法不会因受到伤害而被打断。受到护盾保护后，该目标在15秒内无法再次受到护盾保护。",
+      "talentName": null
+     },
+     {
+      "level": 54,
+      "rank": 9,
+      "spellId": 10900,
+      "acq": "0",
+      "description": "汲取一名队伍成员的灵魂力量，为其施加护盾，吸收749点伤害。持续30秒。护盾存在期间，其施法不会因受到伤害而被打断。受到护盾保护后，该目标在15秒内无法再次受到护盾保护。",
+      "talentName": null
+     },
+     {
+      "level": 60,
+      "rank": 10,
+      "spellId": 10901,
+      "acq": "0",
+      "description": "汲取一名队伍成员的灵魂力量，为其施加护盾，吸收928点伤害。持续30秒。护盾存在期间，其施法不会因受到伤害而被打断。受到护盾保护后，该目标在15秒内无法再次受到护盾保护。",
+      "talentName": null
+     }
+    ]
+   },
+   {
+    "id": "613-588",
+    "line": 613,
+    "name": "心灵之火",
+    "icon": "spell_holy_innerfire",
+    "kind": "trainer",
+    "school": "holy",
+    "tags": [
+     "holy",
+     "instant"
+    ],
+    "learnLevel": 12,
+    "talentLevel": null,
+    "levels": [
+     12,
+     20,
+     30,
+     40,
+     50,
+     60
+    ],
+    "talent": null,
+    "relatedTalents": [
+     {
+      "id": 105842,
+      "name": "精神敏锐",
+      "tree": 0,
+      "row": 2,
+      "tierReq": 10,
+      "granted": false,
+      "labels": [
+       "瞬发法术"
+      ]
+     },
+     {
+      "id": 105841,
+      "name": "强化心灵之火",
+      "tree": 0,
+      "row": 3,
+      "tierReq": 15,
+      "granted": false,
+      "labels": [
+       "描述提及"
+      ]
+     }
+    ],
+    "ranks": [
+     {
+      "level": 12,
+      "rank": 1,
+      "spellId": 588,
+      "acq": "0",
+      "description": "圣洁的能量充满施法者的体内，使目标的防御值提高315点。每次近战或远程伤害都会使牧师消耗一次防护能量。效果可持续600秒，或在若干次防护之后消失。",
+      "talentName": null
+     },
+     {
+      "level": 20,
+      "rank": 2,
+      "spellId": 7128,
+      "acq": "0",
+      "description": "圣洁的能量充满施法者的体内，使目标的防御值提高495点。每次近战或远程伤害都会使牧师消耗一次防护能量。效果可持续600秒，或在若干次防护之后消失。",
+      "talentName": null
+     },
+     {
+      "level": 30,
+      "rank": 3,
+      "spellId": 602,
+      "acq": "0",
+      "description": "圣洁的能量充满施法者的体内，使目标的防御值提高720点。每次近战或远程伤害都会使牧师消耗一次防护能量。效果可持续600秒，或在若干次防护之后消失。",
+      "talentName": null
+     },
+     {
+      "level": 40,
+      "rank": 4,
+      "spellId": 1006,
+      "acq": "0",
+      "description": "圣洁的能量充满施法者的体内，使目标的防御值提高945点。每次近战或远程伤害都会使牧师消耗一次防护能量。效果可持续600秒，或在若干次防护之后消失。",
+      "talentName": null
+     },
+     {
+      "level": 50,
+      "rank": 5,
+      "spellId": 10951,
+      "acq": "0",
+      "description": "圣洁的能量充满施法者的体内，使目标的防御值提高1170点。每次近战或远程伤害都会使牧师消耗一次防护能量。效果可持续600秒，或在若干次防护之后消失。",
+      "talentName": null
+     },
+     {
+      "level": 60,
+      "rank": 6,
+      "spellId": 10952,
+      "acq": "0",
+      "description": "圣洁的能量充满施法者的体内，使目标的防御值提高1395点。每次近战或远程伤害都会使牧师消耗一次防护能量。效果可持续600秒，或在若干次防护之后消失。",
+      "talentName": null
+     }
+    ]
+   },
+   {
+    "id": "613-527",
+    "line": 613,
+    "name": "驱散魔法",
+    "icon": "spell_holy_dispelmagic",
+    "kind": "trainer",
+    "school": "holy",
+    "tags": [
+     "holy",
+     "instant"
+    ],
+    "learnLevel": 18,
+    "talentLevel": null,
+    "levels": [
+     18,
+     36
+    ],
+    "talent": null,
+    "relatedTalents": [
+     {
+      "id": 105842,
+      "name": "精神敏锐",
+      "tree": 0,
+      "row": 2,
+      "tierReq": 10,
+      "granted": false,
+      "labels": [
+       "瞬发法术"
+      ]
+     }
+    ],
+    "ranks": [
+     {
+      "level": 18,
+      "rank": 1,
+      "spellId": 527,
+      "acq": "0",
+      "description": "驱散目标身上的魔法效果，从友方身上移除1个有害法术，或是从敌人身上移除1个有益法术。",
+      "talentName": null
+     },
+     {
+      "level": 36,
+      "rank": 2,
+      "spellId": 988,
+      "acq": "0",
+      "description": "驱散目标身上的魔法效果，从友方身上移除2个有害法术，或是从敌人身上移除2个有益法术。",
+      "talentName": null
+     }
+    ]
+   },
+   {
+    "id": "613-14751",
+    "line": 613,
+    "name": "心灵专注",
+    "icon": "spell_frost_windwalkon",
+    "kind": "talent",
+    "school": "physical",
+    "tags": [
+     "instant"
+    ],
+    "learnLevel": 20,
+    "talentLevel": 20,
+    "levels": [
+     20
+    ],
+    "talent": {
+     "id": 105844,
+     "name": "心灵专注",
+     "tree": 0,
+     "row": 2,
+     "tierReq": 10
+    },
+    "relatedTalents": [
+     {
+      "id": 105844,
+      "name": "心灵专注",
+      "tree": 0,
+      "row": 2,
+      "tierReq": 10,
+      "granted": true,
+      "labels": [
+       "提供"
+      ]
+     },
+     {
+      "id": 105842,
+      "name": "精神敏锐",
+      "tree": 0,
+      "row": 2,
+      "tierReq": 10,
+      "granted": false,
+      "labels": [
+       "瞬发法术"
+      ]
+     }
+    ],
+    "ranks": [
+     {
+      "level": 20,
+      "rank": 1,
+      "spellId": 14751,
+      "acq": "0",
+      "description": "激活之后，你的下一个法术所消耗的法力值减少100%，造成爆击或极效治疗的几率提高25%（如果它是非周期性法术且有可能造成这些效果的话）。",
+      "talentName": "心灵专注"
+     }
+    ]
+   },
+   {
+    "id": "613-9484",
+    "line": 613,
+    "name": "束缚亡灵",
+    "icon": "spell_nature_slow",
+    "kind": "trainer",
+    "school": "holy",
+    "tags": [
+     "holy"
+    ],
+    "learnLevel": 20,
+    "talentLevel": null,
+    "levels": [
+     20,
+     40,
+     60
+    ],
+    "talent": null,
+    "relatedTalents": [],
+    "ranks": [
+     {
+      "level": 20,
+      "rank": 1,
+      "spellId": 9484,
+      "acq": "0",
+      "description": "束缚敌对亡灵单位，最多持续30秒。被束缚的亡灵无法移动、攻击或施法。任何对其造成伤害的行为都将解除束缚。一个牧师在同一时间内只能束缚一个目标。",
+      "talentName": null
+     },
+     {
+      "level": 40,
+      "rank": 2,
+      "spellId": 9485,
+      "acq": "0",
+      "description": "束缚敌对亡灵单位，最多持续40秒。被束缚的亡灵无法移动、攻击或施法。任何对其造成伤害的行为都将解除束缚。一个牧师在同一时间内只能束缚一个目标。",
+      "talentName": null
+     },
+     {
+      "level": 60,
+      "rank": 3,
+      "spellId": 10955,
+      "acq": "0",
+      "description": "束缚敌对亡灵单位，最多持续50秒。被束缚的亡灵无法移动、攻击或施法。任何对其造成伤害的行为都将解除束缚。一个牧师在同一时间内只能束缚一个目标。",
+      "talentName": null
+     }
+    ]
+   },
+   {
+    "id": "613-8129",
+    "line": 613,
+    "name": "法力燃烧",
+    "icon": "spell_shadow_manaburn",
+    "kind": "trainer",
+    "school": "shadow",
+    "tags": [
+     "damage",
+     "shadow"
+    ],
+    "learnLevel": 24,
+    "talentLevel": null,
+    "levels": [
+     24,
+     32,
+     40,
+     48,
+     56
+    ],
+    "talent": null,
+    "relatedTalents": [
+     {
+      "id": 105838,
+      "name": "强化法力燃烧",
+      "tree": 0,
+      "row": 3,
+      "tierReq": 15,
+      "granted": false,
+      "labels": [
+       "描述提及"
+      ]
+     },
+     {
+      "id": 105853,
+      "name": "精神指引",
+      "tree": 1,
+      "row": 4,
+      "tierReq": 20,
+      "granted": false,
+      "labels": [
+       "伤害法术"
+      ]
+     },
+     {
+      "id": 105832,
+      "name": "昏阙",
+      "tree": 2,
+      "row": 0,
+      "tierReq": 0,
+      "granted": false,
+      "labels": [
+       "暗影伤害"
+      ]
+     },
+     {
+      "id": 110851,
+      "name": "暗影集中",
+      "tree": 2,
+      "row": 0,
+      "tierReq": 0,
+      "granted": false,
+      "labels": [
+       "全部暗影法术"
+      ]
+     },
+     {
+      "id": 105829,
+      "name": "暗影延伸",
+      "tree": 2,
+      "row": 1,
+      "tierReq": 5,
+      "granted": false,
+      "labels": [
+       "暗影伤害"
+      ]
+     },
+     {
+      "id": 105821,
+      "name": "暗影之波",
+      "tree": 2,
+      "row": 3,
+      "tierReq": 15,
+      "granted": false,
+      "labels": [
+       "暗影伤害"
+      ]
+     },
+     {
+      "id": 105818,
+      "name": "黑暗",
+      "tree": 2,
+      "row": 5,
+      "tierReq": 25,
+      "granted": false,
+      "labels": [
+       "暗影伤害"
+      ]
+     },
+     {
+      "id": 105817,
+      "name": "暗影形态",
+      "tree": 2,
+      "row": 6,
+      "tierReq": 30,
+      "granted": false,
+      "labels": [
+       "全部暗影法术"
+      ]
+     }
+    ],
+    "ranks": [
+     {
+      "level": 24,
+      "rank": 1,
+      "spellId": 8129,
+      "acq": "0",
+      "description": "从目标身上吸取197点法力值，每吸取1点法力值，目标就受到0.5点伤害。",
+      "talentName": null
+     },
+     {
+      "level": 32,
+      "rank": 2,
+      "spellId": 8131,
+      "acq": "0",
+      "description": "从目标身上吸取319点法力值，每吸取1点法力值，目标就受到0.5点伤害。",
+      "talentName": null
+     },
+     {
+      "level": 40,
+      "rank": 3,
+      "spellId": 10874,
+      "acq": "0",
+      "description": "从目标身上吸取455点法力值，每吸取1点法力值，目标就受到0.5点伤害。",
+      "talentName": null
+     },
+     {
+      "level": 48,
+      "rank": 4,
+      "spellId": 10875,
+      "acq": "0",
+      "description": "从目标身上吸取593点法力值，每吸取1点法力值，目标就受到0.5点伤害。",
+      "talentName": null
+     },
+     {
+      "level": 56,
+      "rank": 5,
+      "spellId": 10876,
+      "acq": "0",
+      "description": "从目标身上吸取759点法力值，每吸取1点法力值，目标就受到0.5点伤害。",
+      "talentName": null
+     }
+    ]
+   },
+   {
+    "id": "613-14752",
+    "line": 613,
+    "name": "神圣之灵",
+    "icon": "spell_holy_divinespirit",
+    "kind": "trainer",
+    "school": "holy",
+    "tags": [
+     "holy",
+     "instant"
+    ],
+    "learnLevel": 30,
+    "talentLevel": null,
+    "levels": [
+     30,
+     40,
+     50,
+     60
+    ],
+    "talent": null,
+    "relatedTalents": [
+     {
+      "id": 105842,
+      "name": "精神敏锐",
+      "tree": 0,
+      "row": 2,
+      "tierReq": 10,
+      "granted": false,
+      "labels": [
+       "瞬发法术"
+      ]
+     }
+    ],
+    "ranks": [
+     {
+      "level": 30,
+      "rank": 1,
+      "spellId": 14752,
+      "acq": "0",
+      "description": "圣洁的能量充满目标全身，令其精神提高17点，持续3600秒。",
+      "talentName": null
+     },
+     {
+      "level": 40,
+      "rank": 2,
+      "spellId": 14818,
+      "acq": "0",
+      "description": "圣洁的能量充满目标全身，令其精神提高23点，持续3600秒。",
+      "talentName": null
+     },
+     {
+      "level": 50,
+      "rank": 3,
+      "spellId": 14819,
+      "acq": "0",
+      "description": "圣洁的能量充满目标全身，令其精神提高33点，持续3600秒。",
+      "talentName": null
+     },
+     {
+      "level": 60,
+      "rank": 4,
+      "spellId": 27841,
+      "acq": "0",
+      "description": "圣洁的能量充满目标全身，令其精神提高40点，持续3600秒。",
+      "talentName": null
+     }
+    ]
+   },
+   {
+    "id": "613-402174",
+    "line": 613,
+    "name": "苦修",
+    "icon": "spell_holy_penance",
+    "kind": "talent",
+    "school": "holy",
+    "tags": [
+     "damage",
+     "direct_heal",
+     "heal",
+     "holy"
+    ],
+    "learnLevel": 30,
+    "talentLevel": 30,
+    "levels": [
+     30,
+     40,
+     50,
+     60
+    ],
+    "talent": {
+     "id": 105834,
+     "name": "苦修",
+     "tree": 0,
+     "row": 4,
+     "tierReq": 20
+    },
+    "relatedTalents": [
+     {
+      "id": 110853,
+      "name": "圣光之力",
+      "tree": 0,
+      "row": 0,
+      "tierReq": 0,
+      "granted": false,
+      "labels": [
+       "描述提及"
+      ]
+     },
+     {
+      "id": 110852,
+      "name": "神圣精准",
+      "tree": 0,
+      "row": 1,
+      "tierReq": 5,
+      "granted": false,
+      "labels": [
+       "全部神圣法术"
+      ]
+     },
+     {
+      "id": 105835,
+      "name": "新生希望",
+      "tree": 0,
+      "row": 4,
+      "tierReq": 20,
+      "granted": false,
+      "labels": [
+       "描述提及"
+      ]
+     },
+     {
+      "id": 105834,
+      "name": "苦修",
+      "tree": 0,
+      "row": 4,
+      "tierReq": 20,
+      "granted": true,
+      "labels": [
+       "提供"
+      ]
+     },
+     {
+      "id": 105840,
+      "name": "神圣庇护",
+      "tree": 0,
+      "row": 5,
+      "tierReq": 25,
+      "granted": false,
+      "labels": [
+       "直接治疗"
+      ]
+     },
+     {
+      "id": 110855,
+      "name": "神圣专精",
+      "tree": 1,
+      "row": 0,
+      "tierReq": 0,
+      "granted": false,
+      "labels": [
+       "全部神圣法术"
+      ]
+     },
+     {
+      "id": 105860,
+      "name": "灵感",
+      "tree": 1,
+      "row": 2,
+      "tierReq": 10,
+      "granted": false,
+      "labels": [
+       "直接治疗"
+      ]
+     },
+     {
+      "id": 105858,
+      "name": "强化治疗术",
+      "tree": 1,
+      "row": 3,
+      "tierReq": 15,
+      "granted": false,
+      "labels": [
+       "描述提及"
+      ]
+     },
+     {
+      "id": 105857,
+      "name": "灼热之光",
+      "tree": 1,
+      "row": 3,
+      "tierReq": 15,
+      "granted": false,
+      "labels": [
+       "神圣伤害"
+      ]
+     },
+     {
+      "id": 105855,
+      "name": "圣光连祷",
+      "tree": 1,
+      "row": 4,
+      "tierReq": 20,
+      "granted": false,
+      "labels": [
+       "治疗法术"
+      ]
+     },
+     {
+      "id": 105854,
+      "name": "救赎之魂",
+      "tree": 1,
+      "row": 4,
+      "tierReq": 20,
+      "granted": false,
+      "labels": [
+       "治疗法术"
+      ]
+     },
+     {
+      "id": 105853,
+      "name": "精神指引",
+      "tree": 1,
+      "row": 4,
+      "tierReq": 20,
+      "granted": false,
+      "labels": [
+       "伤害法术",
+       "治疗法术"
+      ]
+     },
+     {
+      "id": 105852,
+      "name": "精神治疗",
+      "tree": 1,
+      "row": 5,
+      "tierReq": 25,
+      "granted": false,
+      "labels": [
+       "治疗法术"
+      ]
+     }
+    ],
+    "ranks": [
+     {
+      "level": 30,
+      "rank": 1,
+      "spellId": 402174,
+      "acq": "0",
+      "description": "向目标释放圣光能量，立即对一名敌人造成42点神圣伤害，或为一名盟友恢复126点生命值，并在接下来的2秒内每1秒重复一次效果。",
+      "talentName": "苦修"
+     },
+     {
+      "level": 40,
+      "rank": 2,
+      "spellId": 1240720,
+      "acq": "0",
+      "description": "向目标释放圣光能量，立即对一名敌人造成50点神圣伤害，或为一名盟友恢复200点生命值，并在接下来的2秒内每1秒重复一次效果。",
+      "talentName": null
+     },
+     {
+      "level": 50,
+      "rank": 3,
+      "spellId": 1240721,
+      "acq": "0",
+      "description": "向目标释放圣光能量，立即对一名敌人造成68点神圣伤害，或为一名盟友恢复268点生命值，并在接下来的2秒内每1秒重复一次效果。",
+      "talentName": null
+     },
+     {
+      "level": 60,
+      "rank": 4,
+      "spellId": 1316995,
+      "acq": "0",
+      "description": "向目标释放圣光能量，立即对一名敌人造成92点神圣伤害，或为一名盟友恢复425点生命值，并在接下来的2秒内每1秒重复一次效果。",
+      "talentName": null
+     }
+    ]
+   },
+   {
+    "id": "613-1706",
+    "line": 613,
+    "name": "漂浮术",
+    "icon": "spell_holy_layonhands",
+    "kind": "trainer",
+    "school": "holy",
+    "tags": [
+     "holy",
+     "instant"
+    ],
+    "learnLevel": 34,
+    "talentLevel": null,
+    "levels": [
+     34
+    ],
+    "talent": null,
+    "relatedTalents": [
+     {
+      "id": 105842,
+      "name": "精神敏锐",
+      "tree": 0,
+      "row": 2,
+      "tierReq": 10,
+      "granted": false,
+      "labels": [
+       "瞬发法术"
+      ]
+     }
+    ],
+    "ranks": [
+     {
+      "level": 34,
+      "rank": 1,
+      "spellId": 1706,
+      "acq": "0",
+      "description": "使施法者漂浮在离地数尺的空中。漂浮时，你的下落速度降低，并可在水面等表面上移动。骑乘坐骑或受到任何伤害都会取消该效果。持续120秒。",
+      "talentName": null
+     }
+    ]
+   },
+   {
+    "id": "613-10060",
+    "line": 613,
+    "name": "能量灌注",
+    "icon": "spell_holy_powerinfusion",
+    "kind": "talent",
+    "school": "holy",
+    "tags": [
+     "holy",
+     "instant"
+    ],
+    "learnLevel": 40,
+    "talentLevel": 40,
+    "levels": [
+     40
+    ],
+    "talent": {
+     "id": 105836,
+     "name": "能量灌注",
+     "tree": 0,
+     "row": 6,
+     "tierReq": 30
+    },
+    "relatedTalents": [
+     {
+      "id": 105842,
+      "name": "精神敏锐",
+      "tree": 0,
+      "row": 2,
+      "tierReq": 10,
+      "granted": false,
+      "labels": [
+       "瞬发法术"
+      ]
+     },
+     {
+      "id": 105836,
+      "name": "能量灌注",
+      "tree": 0,
+      "row": 6,
+      "tierReq": 30,
+      "granted": true,
+      "labels": [
+       "提供"
+      ]
+     }
+    ],
+    "ranks": [
+     {
+      "level": 40,
+      "rank": 1,
+      "spellId": 10060,
+      "acq": "0",
+      "description": "为目标注入能量，使其法术伤害和治疗量提高20%，持续15秒。",
+      "talentName": "能量灌注"
+     }
+    ]
+   },
+   {
+    "id": "613-21562",
+    "line": 613,
+    "name": "坚韧祷言",
+    "icon": "spell_holy_prayeroffortitude",
+    "kind": "trainer",
+    "school": "holy",
+    "tags": [
+     "holy",
+     "instant"
+    ],
+    "learnLevel": 48,
+    "talentLevel": null,
+    "levels": [
+     48,
+     60
+    ],
+    "talent": null,
+    "relatedTalents": [
+     {
+      "id": 105842,
+      "name": "精神敏锐",
+      "tree": 0,
+      "row": 2,
+      "tierReq": 10,
+      "granted": false,
+      "labels": [
+       "瞬发法术"
+      ]
+     }
+    ],
+    "ranks": [
+     {
+      "level": 48,
+      "rank": 1,
+      "spellId": 21562,
+      "acq": "0",
+      "description": "圣洁的能量充满小队和团队成员的身体，使其耐力提高56点，持续3600秒。",
+      "talentName": null
+     },
+     {
+      "level": 60,
+      "rank": 2,
+      "spellId": 21564,
+      "acq": "0",
+      "description": "圣洁的能量充满小队和团队成员的身体，使其耐力提高70点，持续3600秒。",
+      "talentName": null
+     }
+    ]
+   },
+   {
+    "id": "613-27681",
+    "line": 613,
+    "name": "精神祷言",
+    "icon": "spell_holy_prayerofspirit",
+    "kind": "trainer",
+    "school": "holy",
+    "tags": [
+     "holy",
+     "instant"
+    ],
+    "learnLevel": 60,
+    "talentLevel": null,
+    "levels": [
+     60
+    ],
+    "talent": null,
+    "relatedTalents": [
+     {
+      "id": 105842,
+      "name": "精神敏锐",
+      "tree": 0,
+      "row": 2,
+      "tierReq": 10,
+      "granted": false,
+      "labels": [
+       "瞬发法术"
+      ]
+     }
+    ],
+    "ranks": [
+     {
+      "level": 60,
+      "rank": 1,
+      "spellId": 27681,
+      "acq": "0",
+      "description": "将力量注入所有小队和团队成员体内，使其精神提高40点，持续3600秒。",
+      "talentName": null
+     }
+    ]
+   }
+  ]
+ },
+ "stats": {
+  "talentCount": 52,
+  "treeCounts": {
+   "discipline": 18,
+   "holy": 17,
+   "shadow": 17
+  },
+  "maxRankSum": 148,
+  "skillCount": 44,
+  "skillCounts": {
+   "discipline": 13,
+   "holy": 15,
+   "shadow": 16
+  }
+ }
+}

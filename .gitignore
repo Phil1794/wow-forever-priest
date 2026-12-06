@@ -1,0 +1,6 @@
+tools/cache/
+tools/icon_names.json
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db

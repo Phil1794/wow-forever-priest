@@ -1,0 +1,219 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0b0d12">
+<meta name="description" content="魔兽世界：无限 牧师天赋模拟器。三系天赋、51 点配点、技能等级表、配点码分享，每日自动核对当前客户端版本。">
+<meta property="og:site_name" content="Philcum">
+<meta property="og:type" content="website">
+<meta property="og:title" content="牧师天赋模拟器｜魔兽世界：无限">
+<meta property="og:description" content="三系天赋、51 点配点、技能等级表、配点码分享；每日自动核对客户端版本。">
+<meta property="og:url" content="https://philcum.com/wow-forever/">
+<meta property="og:image" content="https://philcum.com/wow-forever/share.jpg">
+<meta property="og:image:width" content="478">
+<meta property="og:image:height" content="478">
+<link rel="canonical" href="https://philcum.com/wow-forever/">
+<title>牧师天赋模拟器 · 魔兽世界：无限</title>
+<link rel="icon" href="assets/icons/spell_holy_holybolt.jpg">
+<link rel="stylesheet" href="assets/styles.css?v=1.60.1.71309-skills4">
+</head>
+<body>
+<div class="ambient" aria-hidden="true">
+  <div class="ambient-orb orb-gold"></div>
+  <div class="ambient-orb orb-violet"></div>
+  <div class="ambient-orb orb-ivory"></div>
+  <div class="ambient-grain"></div>
+</div>
+
+<header class="topbar">
+  <div class="brand">
+    <div class="brand-mark" aria-hidden="true">
+      <img src="assets/icons/spell_holy_holybolt.jpg" alt="">
+    </div>
+    <div class="brand-text">
+      <h1>牧师天赋模拟器</h1>
+      <p>
+        <span class="game-tag">魔兽世界：无限</span>
+        <span class="dot" aria-hidden="true">·</span>
+        <span id="buildLabel">载入中</span>
+      </p>
+    </div>
+  </div>
+  <div class="topbar-right">
+    <button id="versionPill" class="version-pill is-checking" type="button" aria-haspopup="dialog">
+      <span class="pill-dot" aria-hidden="true"></span>
+      <span id="versionText">版本核对中</span>
+    </button>
+    <span id="lastCheck" class="last-check" aria-live="polite"></span>
+  </div>
+</header>
+
+<div id="versionBanner" class="banner" hidden role="status">
+  <div class="banner-mark" aria-hidden="true">!</div>
+  <div class="banner-body">
+    <strong id="bannerTitle"></strong>
+    <p id="bannerText"></p>
+  </div>
+  <button id="bannerRetry" class="banner-action" type="button">重新核对</button>
+</div>
+
+<main class="page">
+  <section class="summary" aria-label="配点概览">
+    <div class="points-card">
+      <div class="points-main">
+        <span id="pointsSpent">0</span><span class="points-slash">/</span><span id="pointsMax">51</span>
+      </div>
+      <div class="points-caption">已分配天赋点</div>
+      <div id="treeBreakdown" class="tree-breakdown"></div>
+    </div>
+    <div class="toolbar" aria-label="操作">
+      <button id="resetBtn" class="btn" type="button">重置</button>
+      <button id="copyBtn" class="btn btn-primary" type="button">复制配点码</button>
+      <button id="importBtn" class="btn" type="button">导入</button>
+      <button id="helpBtn" class="btn btn-ghost" type="button">说明</button>
+    </div>
+  </section>
+
+  <div class="view-switch" role="group" aria-label="切换视图">
+    <button class="view-tab is-active" type="button" data-view="talents" aria-pressed="true">天赋树</button>
+    <button class="view-tab" type="button" data-view="skills" aria-pressed="false">技能表</button>
+  </div>
+
+  <section id="trees" class="trees" aria-label="牧师天赋树">
+    <div class="state-card" id="loadingCard">
+      <span class="spinner" aria-hidden="true"></span>
+      正在载入天赋数据…
+    </div>
+  </section>
+
+  <section id="skillsView" class="skills-view" hidden aria-label="牧师技能一览">
+    <div class="skills-head">
+      <div id="skillTabs" class="skill-tabs" role="tablist" aria-label="技能系别"></div>
+      <div class="skill-controls">
+        <div class="segmented" role="group" aria-label="展示方式">
+          <button class="seg-btn is-active" type="button" data-skill-mode="level" aria-pressed="true">按等级</button>
+          <button class="seg-btn" type="button" data-skill-mode="skill" aria-pressed="false">按技能</button>
+        </div>
+        <label class="search-box">
+          <span class="search-icon" aria-hidden="true">⌕</span>
+          <input id="skillSearch" type="search" placeholder="搜索技能或天赋…" autocomplete="off" aria-label="搜索技能或天赋">
+        </label>
+      </div>
+    </div>
+    <p id="skillsSummary" class="skills-summary"></p>
+    <div id="globalTalents" class="global-talents" hidden></div>
+    <div id="skillsContent" class="skills-content"></div>
+  </section>
+</main>
+
+<footer class="footer">
+  <span>数据源：wago.tools · 客户端 <span id="footerBuild">—</span></span>
+  <span class="footer-sep" aria-hidden="true">·</span>
+  <span>非官方工具，数值以游戏内为准</span>
+</footer>
+
+<div id="tooltip" class="tooltip" hidden></div>
+
+<div id="panelBackdrop" class="panel-backdrop" hidden></div>
+<section id="talentPanel" class="talent-panel" hidden aria-live="polite" aria-label="天赋详情">
+  <div class="panel-grip" aria-hidden="true"></div>
+  <button id="panelClose" class="icon-btn panel-close" type="button" aria-label="关闭天赋详情">×</button>
+  <div class="panel-head">
+    <img id="panelIcon" class="panel-icon" alt="">
+    <div class="panel-title">
+      <h2 id="panelName"></h2>
+      <p id="panelRank"></p>
+    </div>
+  </div>
+  <div id="panelBody" class="panel-body"></div>
+  <div class="panel-actions">
+    <button id="panelMinus" class="btn btn-danger" type="button">减一点</button>
+    <button id="panelPlus" class="btn btn-primary" type="button">加一点</button>
+  </div>
+</section>
+
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+<dialog id="importDialog" class="dialog">
+  <form method="dialog" id="importForm">
+    <h2>导入配点码</h2>
+    <p class="dialog-note">粘贴配点码，或直接粘贴带 <code>#b=</code> 的完整链接。</p>
+    <textarea id="importText" rows="4" spellcheck="false" placeholder="WF1-1.60.1.71309-…"></textarea>
+    <p id="importError" class="form-error" hidden></p>
+    <div class="dialog-actions">
+      <button class="btn btn-ghost" value="cancel" type="submit">取消</button>
+      <button id="importConfirm" class="btn btn-primary" value="default" type="submit">导入</button>
+    </div>
+  </form>
+</dialog>
+
+<dialog id="helpDialog" class="dialog dialog-wide">
+  <div class="dialog-head">
+    <h2>使用说明</h2>
+    <button class="icon-btn" data-close-dialog type="button" aria-label="关闭">×</button>
+  </div>
+  <div class="dialog-scroll">
+    <h3>配点规则</h3>
+    <ul class="rules-list">
+      <li>60 级共 <strong>51 点</strong>天赋，10 级开始每级 1 点。</li>
+      <li>除第一层外，每层需要在本系已投入 <strong>5 × 层数</strong> 点。</li>
+      <li>带前置的天赋，需要前置天赋<strong>点满</strong>后才能加点。</li>
+      <li>桌面端：左键加点，右键减点；手机端：点击加点，长按减点。也可以使用详情面板里的按钮。</li>
+      <li>减点会使已点天赋失效时，会被阻止；请先从深层/后继天赋减点。</li>
+    </ul>
+
+    <h3>配点码</h3>
+    <p>每次改动会自动写入地址栏并保存在本机浏览器。点「复制配点码」得到完整链接，发给队友即可复现同一套配点。</p>
+
+    <h3>版本核对</h3>
+    <p>页面每天最多自动向 <code>wago.tools</code> 查询一次 <code>wowf</code> 产品的最新客户端 build，并与本页数据 build 比对；同一天再次打开会使用本地缓存。点「重新核对」可强制查询。发现客户端更新时只提示、<strong>不会自动改动天赋数据</strong>，避免未经验证的数据变化影响配点。</p>
+
+    <h3>数据来源</h3>
+    <p>天赋树结构、每级数值、中文名称与描述均来自当前客户端数据（wago.tools DB2 导出），经 <code>tools/sync_data.py</code> 生成。数据库版本：<span id="helpBuild">—</span>，生成时间：<span id="helpGenerated">—</span>。</p>
+    <p class="fineprint">本工具为非官方粉丝工具，不使用暴雪官方接口；游戏图标版权归 Blizzard Entertainment 所有。最终数值以游戏内为准。</p>
+  </div>
+</dialog>
+
+<dialog id="skillDialog" class="dialog dialog-skill">
+  <div class="dialog-head skill-dialog-head">
+    <div class="skill-dialog-title">
+      <img id="skillDialogIcon" class="skill-dialog-icon" alt="">
+      <div>
+        <h2 id="skillDialogName"></h2>
+        <p id="skillDialogMeta" class="skill-dialog-meta"></p>
+      </div>
+    </div>
+    <button class="icon-btn" data-close-dialog type="button" aria-label="关闭">×</button>
+  </div>
+  <div id="skillDialogBody" class="dialog-scroll"></div>
+</dialog>
+
+<dialog id="versionDialog" class="dialog">
+  <div class="dialog-head">
+    <h2>版本核对</h2>
+    <button class="icon-btn" data-close-dialog type="button" aria-label="关闭">×</button>
+  </div>
+  <dl class="version-list">
+    <div><dt>本页数据</dt><dd id="vData">—</dd></div>
+    <div><dt>生成时间</dt><dd id="vGenerated">—</dd></div>
+    <div><dt>最新客户端</dt><dd id="vLatest">—</dd></div>
+    <div><dt>上次核对</dt><dd id="vChecked">—</dd></div>
+    <div><dt>数据校验</dt><dd id="vIntegrity">—</dd></div>
+    <div><dt>数据源</dt><dd>wago.tools · wowf</dd></div>
+  </dl>
+  <p id="vHint" class="dialog-note"></p>
+  <p class="dialog-note">自动核对每天最多一次；同一天打开使用本地缓存，「重新核对」不受限制。</p>
+  <div class="dialog-actions">
+    <button class="btn btn-ghost" data-close-dialog type="button">关闭</button>
+    <button id="recheckBtn" class="btn btn-primary" type="button">重新核对</button>
+  </div>
+</dialog>
+
+<noscript>
+  <div class="state-card">这个配点器需要启用 JavaScript。</div>
+</noscript>
+
+<script src="assets/app.js?v=1.60.1.71309-skills4" defer></script>
+</body>
+</html>
